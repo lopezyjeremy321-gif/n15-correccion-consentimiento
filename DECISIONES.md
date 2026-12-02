@@ -12,3 +12,19 @@
 10. **Guías por CMP** (Cookiebot, OneTrust, CookieYes, Complianz) en ES y EN: dicen qué buscar, no la ruta exacta del menú, porque cambia con las versiones.
 11. **Fuentes:** Gabarito (títulos), Commissioner (texto) y Spline Sans Mono (datos), de Fontsource vía jsDelivr, OFL-1.1 (versión 5.3.0), no usadas en los otros repos.
 12. **Términos y privacidad** propios, en borrador, con límite de responsabilidad (lo pagado en 12 meses) y «no es asesoría legal ni de DPO».
+
+## 2026-12-02 · Precios aprobados y Creem
+
+- **Precios aprobados por delegación**: Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»). Se aprueban los precios ya publicados; se revisan tras el primer cliente real con horas medidas.
+- Productos creados en Creem (merchant of record, tienda Jeiperd, modo live, categoría fiscal «Digital goods or service»). Solo productos de precio fijo; lo que es «desde» o a medida sigue por presupuesto.
+- Los productos «50% deposit» se cobran dos veces: al firmar y al entregar (el mismo enlace sirve para ambos pagos).
+- La página muestra una sección «Contratar / Buy» generada por `scripts/creem.py` a partir de `negocio/creem-links.json`.
+
+| Producto | Precio | Enlace de pago |
+|---|---|---|
+| Consent fix · Essential · 50% deposit | US$300 | https://www.creem.io/payment/prod_5vmgvkG1uVnokIgQPyWZUJ |
+| Consent fix · Complete · 50% deposit | US$500 | https://www.creem.io/payment/prod_4tl0RRRDUK08RVDIWT4oQv |
+| Consent fix · multi-domain or multi-language · 50% deposit | US$750 | https://www.creem.io/payment/prod_6jonzsbt1t1wSYtU3VtzTh |
+| Consent monitoring · Basic | US$49/mes | https://www.creem.io/payment/prod_7iR2i0Y0YX4rSQvvefefAq |
+| Consent monitoring · Plus | US$99/mes | https://www.creem.io/payment/prod_2QU7hZT4VGMseMd3SSsv6X |
+

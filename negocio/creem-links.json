@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Consent fix · Essential · 50% deposit",
+    "precio": 300,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_5vmgvkG1uVnokIgQPyWZUJ"
+  },
+  {
+    "nombre": "Consent fix · Complete · 50% deposit",
+    "precio": 500,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_4tl0RRRDUK08RVDIWT4oQv"
+  },
+  {
+    "nombre": "Consent fix · multi-domain or multi-language · 50% deposit",
+    "precio": 750,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_6jonzsbt1t1wSYtU3VtzTh"
+  },
+  {
+    "nombre": "Consent monitoring · Basic",
+    "precio": 49,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_7iR2i0Y0YX4rSQvvefefAq"
+  },
+  {
+    "nombre": "Consent monitoring · Plus",
+    "precio": 99,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_2QU7hZT4VGMseMd3SSsv6X"
+  }
+]
