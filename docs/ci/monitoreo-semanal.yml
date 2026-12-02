@@ -1,0 +1,26 @@
+# BORRADOR (no activo): copiar a .github/workflows/ en un repo PRIVADO de clientes cuando Jeremy lo apruebe.
+# Escaneo semanal de cada sitio verificado con el motor de PP10 y alertas (correccion/monitor.py).
+# El token de API de GitHub actual no puede escribir workflows: por eso vive en docs/ci/.
+name: monitoreo-semanal
+on:
+  schedule:
+    - cron: "0 12 * * 1"
+  workflow_dispatch: {}
+jobs:
+  escanear:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Escanear sitios verificados
+        env:
+          N15_SECRETO: ${{ secrets.N15_SECRETO }}
+        run: |
+          # clientes.txt: una línea "nombre|https://dominio" por cliente con autorización firmada
+          while IFS='|' read -r nombre url; do
+            token=$(python -c "import os,sys; from correccion.monitor import token_propiedad; print(token_propiedad(sys.argv[1], os.environ['N15_SECRETO']))" "$url")
+            python -m consent_check escanear "$url" --token "$token" --nombre "$nombre" || echo "fallo $nombre"
+          done < clientes.txt

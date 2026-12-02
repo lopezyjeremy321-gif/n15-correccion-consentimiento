@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /tienda/
+Sitemap: https://n15-correccion-consentimiento.vercel.app/sitemap.xml

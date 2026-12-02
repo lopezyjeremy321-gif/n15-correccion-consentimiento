@@ -1,0 +1,140 @@
+{
+ "fuente": "escaneos reales de PP10 sobre su tienda demo (datos/pp10/)",
+ "primer_escaneo_rota": [
+  {
+   "tipo": "hallazgo",
+   "id": "antes",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "hallazgo",
+   "id": "capa",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "hallazgo",
+   "id": "cm_concedido",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "hallazgo",
+   "id": "rechazo",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "hallazgo",
+   "id": "gpc",
+   "gravedad": "alta"
+  }
+ ],
+ "rota_a_corregida": [
+  {
+   "tipo": "hallazgo_resuelto",
+   "id": "antes",
+   "gravedad": "info"
+  },
+  {
+   "tipo": "hallazgo_resuelto",
+   "id": "capa",
+   "gravedad": "info"
+  },
+  {
+   "tipo": "hallazgo_resuelto",
+   "id": "cm_concedido",
+   "gravedad": "info"
+  },
+  {
+   "tipo": "hallazgo_resuelto",
+   "id": "cm_v2",
+   "gravedad": "info"
+  },
+  {
+   "tipo": "hallazgo_resuelto",
+   "id": "gpc",
+   "gravedad": "info"
+  },
+  {
+   "tipo": "hallazgo_resuelto",
+   "id": "no_vender",
+   "gravedad": "info"
+  },
+  {
+   "tipo": "hallazgo_resuelto",
+   "id": "rechazo",
+   "gravedad": "info"
+  }
+ ],
+ "corregida_a_rota_regresion": [
+  {
+   "tipo": "tracker_nuevo_antes",
+   "escenario": "gpc_sin_interaccion",
+   "proveedor": "google_analytics",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "tracker_nuevo_antes",
+   "escenario": "gpc_sin_interaccion",
+   "proveedor": "meta",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "tracker_nuevo_antes",
+   "escenario": "gpc_sin_interaccion",
+   "proveedor": "tiktok",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "tracker_nuevo_antes",
+   "escenario": "sin_interaccion",
+   "proveedor": "google_analytics",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "tracker_nuevo_antes",
+   "escenario": "sin_interaccion",
+   "proveedor": "meta",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "tracker_nuevo_antes",
+   "escenario": "sin_interaccion",
+   "proveedor": "tiktok",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "hallazgo_nuevo",
+   "id": "antes",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "hallazgo_nuevo",
+   "id": "capa",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "hallazgo_nuevo",
+   "id": "cm_concedido",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "hallazgo_nuevo",
+   "id": "cm_v2",
+   "gravedad": "media"
+  },
+  {
+   "tipo": "hallazgo_nuevo",
+   "id": "gpc",
+   "gravedad": "alta"
+  },
+  {
+   "tipo": "hallazgo_nuevo",
+   "id": "no_vender",
+   "gravedad": "baja"
+  },
+  {
+   "tipo": "hallazgo_nuevo",
+   "id": "rechazo",
+   "gravedad": "alta"
+  }
+ ]
+}

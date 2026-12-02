@@ -1,0 +1,200 @@
+{
+ "axe": {
+  "/consent-fix/ light": [],
+  "/es/correccion-consentimiento/ light": [],
+  "/terms/ light": [],
+  "/privacy/ light": [],
+  "/es/terminos/ light": [],
+  "/es/privacidad/ light": [],
+  "/consent-fix/ dark": [],
+  "/es/correccion-consentimiento/ dark": [],
+  "/terms/ dark": [],
+  "/privacy/ dark": [],
+  "/es/terminos/ dark": [],
+  "/es/privacidad/ dark": [],
+  "/tienda/corregida/ + panel light": [],
+  "/tienda/corregida/ + panel dark": []
+ },
+ "movil": {
+  "/consent-fix/": true,
+  "/es/correccion-consentimiento/": true,
+  "/terms/": true,
+  "/privacy/": true,
+  "/es/terminos/": true,
+  "/es/privacidad/": true,
+  "/tienda/mala/": true,
+  "/tienda/corregida/": true,
+  "panel del escáner": true
+ },
+ "escaner": {
+  "mala_antes": {
+   "ids_navegador": [
+    "antes",
+    "capa",
+    "cm_concedido",
+    "cm_v2",
+    "no_vender"
+   ],
+   "ids_python": [
+    "antes",
+    "capa",
+    "cm_concedido",
+    "cm_v2",
+    "no_vender"
+   ],
+   "identico": true,
+   "marketing": [
+    "google_analytics",
+    "meta",
+    "tiktok"
+   ],
+   "cmp": null,
+   "gpc": false,
+   "etiquetas_terceros": [
+    "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000"
+   ]
+  },
+  "mala_con_rechazo": {
+   "ids_navegador": [
+    "antes",
+    "capa",
+    "cm_concedido",
+    "rechazo",
+    "cm_v2",
+    "no_vender"
+   ],
+   "ids_python": [
+    "antes",
+    "capa",
+    "cm_concedido",
+    "rechazo",
+    "cm_v2",
+    "no_vender"
+   ],
+   "identico": true,
+   "marketing": [
+    "google_analytics",
+    "meta",
+    "tiktok"
+   ],
+   "cmp": null,
+   "gpc": false,
+   "etiquetas_terceros": [
+    "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000"
+   ]
+  },
+  "corregida_antes": {
+   "ids_navegador": [],
+   "ids_python": [],
+   "identico": true,
+   "marketing": [],
+   "cmp": null,
+   "gpc": false,
+   "etiquetas_terceros": []
+  },
+  "corregida_con_rechazo": {
+   "ids_navegador": [],
+   "ids_python": [],
+   "identico": true,
+   "marketing": [],
+   "cmp": null,
+   "gpc": false,
+   "etiquetas_terceros": []
+  },
+  "mala_gpc": {
+   "ids_navegador": [
+    "antes",
+    "capa",
+    "cm_concedido",
+    "gpc",
+    "cm_v2",
+    "no_vender"
+   ],
+   "ids_python": [
+    "antes",
+    "capa",
+    "cm_concedido",
+    "gpc",
+    "cm_v2",
+    "no_vender"
+   ],
+   "identico": true,
+   "marketing": [
+    "google_analytics",
+    "meta",
+    "tiktok"
+   ],
+   "cmp": null,
+   "gpc": true,
+   "etiquetas_terceros": [
+    "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000"
+   ]
+  },
+  "corregida_gpc": {
+   "ids_navegador": [],
+   "ids_python": [],
+   "identico": true,
+   "marketing": [],
+   "cmp": null,
+   "gpc": true,
+   "etiquetas_terceros": []
+  }
+ },
+ "cotizador": {
+  "inicial": {
+   "plan": "Esencial",
+   "precio": "US$600",
+   "descuento": "—",
+   "total": "US$600",
+   "dias": "3 días hábiles",
+   "monitoreo": "no incluido"
+  },
+  "final": {
+   "plan": "Varios dominios o idiomas",
+   "precio": "US$1.500",
+   "descuento": "−US$150",
+   "total": "US$1.350",
+   "dias": "8 días hábiles",
+   "monitoreo": "US$49/mes"
+  },
+  "esperado": {
+   "plan": "multi",
+   "precio": 1500,
+   "descuento": 150,
+   "total": 1350,
+   "dias": 8,
+   "monitoreo_mes": 49
+  },
+  "a_medida": "Presupuesto a medida"
+ },
+ "archivos": {
+  "/docs/cmp/cookiebot.es.md": true,
+  "/docs/cmp/cookiebot.en.md": true,
+  "/docs/cmp/onetrust.es.md": true,
+  "/docs/cmp/onetrust.en.md": true,
+  "/docs/cmp/cookieyes.es.md": true,
+  "/docs/cmp/cookieyes.en.md": true,
+  "/docs/cmp/complianz.es.md": true,
+  "/docs/cmp/complianz.en.md": true,
+  "/informes/mala/informe_es.pdf": true,
+  "/informes/corregida/informe_en.pdf": true,
+  "/escaner.js": true,
+  "/escaner.css": true,
+  "/llms.txt": true
+ },
+ "errores_js": [],
+ "respuestas_de_terceros": [],
+ "bloqueadas_por_el_navegador": [
+  "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq · csp",
+  "https://connect.facebook.net/en_US/fbevents.js · csp",
+  "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000 · csp"
+ ],
+ "csp": "default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'; object-src 'none'; media-src 'self'",
+ "axe_total": 0
+}

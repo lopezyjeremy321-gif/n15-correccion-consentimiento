@@ -1,0 +1,105 @@
+{
+ "nota": "Títulos y arreglos de cada hallazgo. Tomados de PP10 (consent_check/analisis.py) más sin_banner. Los usan motor.py y escaner.js.",
+ "hallazgos": {
+  "antes": {
+   "titulo": {
+    "es": "Trackers de marketing antes de cualquier elección",
+    "en": "Marketing trackers before any choice"
+   },
+   "arreglo": {
+    "es": "Cargar Google, Meta y TikTok solo desde el gestor de consentimiento (GTM con activadores de consentimiento o bloqueo del CMP), nunca en el HTML de la página.",
+    "en": "Load Google, Meta and TikTok only through the consent manager (GTM consent triggers or CMP blocking), never directly in the page HTML."
+   }
+  },
+  "rechazo": {
+   "titulo": {
+    "es": "Después de «rechazar» siguen los trackers",
+    "en": "Trackers still present after “reject”"
+   },
+   "arreglo": {
+    "es": "Que «rechazar» deje el Consent Mode en denied y que las etiquetas de Meta/TikTok tengan la condición de consentimiento de marketing.",
+    "en": "Make “reject” keep Consent Mode denied and put a marketing-consent condition on the Meta/TikTok tags."
+   }
+  },
+  "capa": {
+   "titulo": {
+    "es": "No hay «Rechazar» en la primera capa del banner",
+    "en": "No “Reject” on the banner’s first layer"
+   },
+   "arreglo": {
+    "es": "Poner «Rechazar todo» junto a «Aceptar todo» en la primera pantalla del banner (lo exigen la AEPD y el CEPD).",
+    "en": "Put “Reject all” next to “Accept all” on the banner’s first screen (required by the Spanish AEPD and the EDPB)."
+   }
+  },
+  "desigual": {
+   "titulo": {
+    "es": "«Aceptar» destaca más que «Rechazar»",
+    "en": "“Accept” stands out more than “Reject”"
+   },
+   "arreglo": {
+    "es": "Mismo tamaño, mismo estilo y misma visibilidad para aceptar y rechazar.",
+    "en": "Same size, style and visibility for accept and reject."
+   }
+  },
+  "cm_falta": {
+   "titulo": {
+    "es": "Consent Mode no está configurado",
+    "en": "Consent Mode is not set up"
+   },
+   "arreglo": {
+    "es": "Añadir gtag('consent','default',…) con las cuatro señales en denied antes de cualquier etiqueta de Google.",
+    "en": "Add gtag('consent','default',…) with the four signals denied before any Google tag."
+   }
+  },
+  "cm_v2": {
+   "titulo": {
+    "es": "Consent Mode incompleto: faltan las señales v2",
+    "en": "Consent Mode incomplete: v2 signals missing"
+   },
+   "arreglo": {
+    "es": "Añadir ad_user_data y ad_personalization (obligatorias para usar audiencias de Google en el EEE desde marzo de 2024).",
+    "en": "Add ad_user_data and ad_personalization (required for Google audience features in the EEA since March 2024)."
+   }
+  },
+  "cm_concedido": {
+   "titulo": {
+    "es": "Consent Mode concede por defecto",
+    "en": "Consent Mode grants by default"
+   },
+   "arreglo": {
+    "es": "Por defecto, las cuatro señales en denied; solo el clic del visitante las cambia a granted.",
+    "en": "Default all four signals to denied; only the visitor’s click changes them to granted."
+   }
+  },
+  "gpc": {
+   "titulo": {
+    "es": "Se ignora la señal GPC del navegador",
+    "en": "The browser’s GPC signal is ignored"
+   },
+   "arreglo": {
+    "es": "Leer navigator.globalPrivacyControl y, si es true, dejar la publicidad denegada y no cargar Meta ni TikTok (California y otros estados lo exigen).",
+    "en": "Read navigator.globalPrivacyControl and, when true, keep advertising denied and don’t load Meta or TikTok (required in California and other states)."
+   }
+  },
+  "no_vender": {
+   "titulo": {
+    "es": "Falta el enlace «No vender ni compartir mis datos»",
+    "en": "No “Do Not Sell or Share” link"
+   },
+   "arreglo": {
+    "es": "Añadir en el pie un enlace «No vender ni compartir mis datos personales» que desactive la publicidad.",
+    "en": "Add a “Do Not Sell or Share My Personal Information” footer link that turns advertising off."
+   }
+  },
+  "sin_banner": {
+   "titulo": {
+    "es": "Hay trackers de marketing y no se ve ningún banner de consentimiento",
+    "en": "Marketing trackers load and no consent banner is visible"
+   },
+   "arreglo": {
+    "es": "Instalar un gestor de consentimiento (CMP) con «Aceptar» y «Rechazar» en la primera capa y bloquear las etiquetas hasta la elección.",
+    "en": "Install a consent manager (CMP) with “Accept” and “Reject” on the first layer and block the tags until the visitor chooses."
+   }
+  }
+ }
+}

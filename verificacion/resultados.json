@@ -1,0 +1,129 @@
+{
+ "fecha": "2026-12-02",
+ "escaner_en_tiendas": {
+  "mala_antes": {
+   "hallazgos": [
+    "antes",
+    "capa",
+    "cm_concedido",
+    "cm_v2",
+    "no_vender"
+   ],
+   "marketing": [
+    "google_analytics",
+    "meta",
+    "tiktok"
+   ],
+   "igual_que_python": true,
+   "gpc": false
+  },
+  "mala_con_rechazo": {
+   "hallazgos": [
+    "antes",
+    "capa",
+    "cm_concedido",
+    "rechazo",
+    "cm_v2",
+    "no_vender"
+   ],
+   "marketing": [
+    "google_analytics",
+    "meta",
+    "tiktok"
+   ],
+   "igual_que_python": true,
+   "gpc": false
+  },
+  "corregida_antes": {
+   "hallazgos": [],
+   "marketing": [],
+   "igual_que_python": true,
+   "gpc": false
+  },
+  "corregida_con_rechazo": {
+   "hallazgos": [],
+   "marketing": [],
+   "igual_que_python": true,
+   "gpc": false
+  },
+  "mala_gpc": {
+   "hallazgos": [
+    "antes",
+    "capa",
+    "cm_concedido",
+    "gpc",
+    "cm_v2",
+    "no_vender"
+   ],
+   "marketing": [
+    "google_analytics",
+    "meta",
+    "tiktok"
+   ],
+   "igual_que_python": true,
+   "gpc": true
+  },
+  "corregida_gpc": {
+   "hallazgos": [],
+   "marketing": [],
+   "igual_que_python": true,
+   "gpc": true
+  }
+ },
+ "cotizador_caso": {
+  "pedido": "1 dominio, 2 idiomas, 4 etiquetas, Google, cliente de N2/N4, monitoreo básico",
+  "pagina": {
+   "plan": "Varios dominios o idiomas",
+   "precio": "US$1.500",
+   "descuento": "−US$150",
+   "total": "US$1.350",
+   "dias": "8 días hábiles",
+   "monitoreo": "US$49/mes"
+  },
+  "python": {
+   "plan": "multi",
+   "precio": 1500,
+   "descuento": 150,
+   "total": 1350,
+   "dias": 8,
+   "monitoreo_mes": 49
+  }
+ },
+ "monitor_demo": {
+  "rota_a_corregida_resueltos": 7,
+  "regresion_trackers_nuevos": 6
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 14,
+ "errores_js": 0,
+ "respuestas_de_terceros": 0,
+ "intentos_bloqueados_por_csp": [
+  "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq",
+  "https://connect.facebook.net/en_US/fbevents.js",
+  "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000"
+ ],
+ "movil_sin_scroll_horizontal": true,
+ "pruebas": {
+  "ejecutadas": 14,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "escaner_navegador_igual_que_python_en_todos_los_casos": true,
+  "mala_detecta_los_3_pixeles_antes_de_elegir": true,
+  "mala_detecta_rechazar_escondido_y_consent_mode_concedido": true,
+  "mala_detecta_que_rechazar_no_apaga_nada": true,
+  "mala_detecta_gpc_ignorado": true,
+  "corregida_0_hallazgos_antes_rechazo_y_gpc": true,
+  "cotizador_igual_que_python": true,
+  "cotizador_a_medida_con_5_dominios": true,
+  "marcador_carga_escaner_del_sitio": true,
+  "csp_igual_que_vercel_y_0_respuestas_de_terceros": true,
+  "documentos_servidos": true,
+  "monitor_alerta_regresion_con_datos_de_pp10": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ }
+}
