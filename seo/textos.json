@@ -1,0 +1,34 @@
+{
+  "/consent-fix/": {
+    "title": "Consent Mode v2 and cookie banner fix, fixed price",
+    "description": "Free check: do Meta, Google or TikTok pixels fire before visitors choose? I fix Google Tag Manager, Consent Mode v2 and your CMP. From US$600, fixed price."
+  },
+  "/": {
+    "title": "Consent Mode v2 and cookie banner fix, fixed price",
+    "description": "Free check: do Meta, Google or TikTok pixels fire before visitors choose? I fix Google Tag Manager, Consent Mode v2 and your CMP. From US$600, fixed price."
+  },
+  "/es/correccion-consentimiento/": {
+    "title": "Corrección de Consent Mode v2 y cookies a precio fijo",
+    "description": "Revisión gratis: ¿Meta, Google o TikTok se disparan antes de que el visitante elija? Corrijo Google Tag Manager, Consent Mode v2 y su CMP. Desde US$600."
+  },
+  "/es/": {
+    "title": "Corrección de Consent Mode v2 y cookies a precio fijo",
+    "description": "Revisión gratis: ¿Meta, Google o TikTok se disparan antes de que el visitante elija? Corrijo Google Tag Manager, Consent Mode v2 y su CMP. Desde US$600."
+  },
+  "/privacy/": {
+    "title": "Privacy policy · Consent Mode v2 fix service",
+    "description": "How the consent fix site handles data: no cookies or pixels, a free bookmark check whose result stays in your browser, and how to ask for deletion."
+  },
+  "/es/privacidad/": {
+    "title": "Política de privacidad · corrección de Consent Mode v2",
+    "description": "Cómo trata los datos el sitio: sin cookies ni píxeles, una revisión gratis con marcador cuyo resultado se queda en su navegador y cómo pedir el borrado."
+  },
+  "/terms/": {
+    "title": "Terms of the Consent Mode v2 and cookie banner fix",
+    "description": "Terms of the fixed-price fix: technical setup of Google Tag Manager, Consent Mode v2 and your CMP, 50% deposit, optional monitoring. Not legal advice."
+  },
+  "/es/terminos/": {
+    "title": "Términos de la corrección de Consent Mode v2 y cookies",
+    "description": "Términos de la corrección a precio fijo: configuración técnica de Google Tag Manager, Consent Mode v2 y su CMP, 50 % al empezar. No es asesoría legal."
+  }
+}
