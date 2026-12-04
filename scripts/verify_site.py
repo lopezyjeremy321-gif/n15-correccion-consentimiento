@@ -1,4 +1,4 @@
-"""Verificación de N15 con un servidor local (puerto 4670) que aplica las MISMAS cabeceras que Vercel (web/vercel.json, con
+"""Verificación de N15 con un servidor local (puerto 5125) que aplica las MISMAS cabeceras que Vercel (web/vercel.json, con
 la CSP que bloquea a Google, Meta y TikTok): axe (WCAG 2.2 AA + buenas prácticas) en EN, ES, términos, privacidad y la
 tienda corregida con el panel del escáner abierto, claro y oscuro; móvil 390 px sin scroll horizontal; el escáner
 gratuito usado de verdad en las dos tiendas demo (antes de elegir, después de rechazar y con GPC), comparando cada
@@ -24,10 +24,10 @@ from correccion import cotizador as C  # noqa: E402
 from correccion import monitor as MON  # noqa: E402
 from correccion import motor as MO  # noqa: E402
 
-PUERTO = 4670
+PUERTO = 5125
 BASE = f"http://127.0.0.1:{PUERTO}"
 TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"]
-PAGINAS = ("/consent-fix/", "/es/correccion-consentimiento/", "/terms/", "/privacy/", "/es/terminos/", "/es/privacidad/")
+PAGINAS = ("/consent-fix/", "/es/correccion-consentimiento/", "/terms/", "/privacy/", "/es/terminos/", "/es/privacidad/", "/consent-monitoring/", "/es/monitoreo-consentimiento/")
 CABECERAS = {h["key"]: h["value"] for h in json.loads((ROOT / "web" / "vercel.json").read_text(encoding="utf-8"))["headers"][0]["headers"]}
 GPC_JS = "Object.defineProperty(Navigator.prototype, 'globalPrivacyControl', {get: () => true, configurable: true});"
 F = MO.firmas()

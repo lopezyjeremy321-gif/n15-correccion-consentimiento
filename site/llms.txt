@@ -4,5 +4,6 @@
 
 - English: https://n15-correccion-consentimiento.vercel.app/consent-fix/
 - Español: https://n15-correccion-consentimiento.vercel.app/es/correccion-consentimiento/
+- Consent monitoring: https://n15-correccion-consentimiento.vercel.app/consent-monitoring/
 - Code: https://github.com/lopezyjeremy321-gif/n15-correccion-consentimiento
 - Proof (PP10 scanner): https://pp10-verificador-consentimiento.vercel.app/

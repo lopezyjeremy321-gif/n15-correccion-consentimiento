@@ -1,19 +1,19 @@
 {
   "/consent-fix/": {
-    "title": "Consent Mode v2 and cookie banner fix, fixed price",
-    "description": "Free check: do Meta, Google or TikTok pixels fire before visitors choose? I fix Google Tag Manager, Consent Mode v2 and your CMP. From US$600, fixed price."
+    "title": "Consent Mode v2 and cookie banner fix | Jeiperd",
+    "description": "Free check: do Meta, Google or TikTok pixels fire before visitors choose? I fix Google Tag Manager, Consent Mode v2 and your CMP. Book a 15-min call."
   },
   "/": {
-    "title": "Consent Mode v2 and cookie banner fix, fixed price",
-    "description": "Free check: do Meta, Google or TikTok pixels fire before visitors choose? I fix Google Tag Manager, Consent Mode v2 and your CMP. From US$600, fixed price."
+    "title": "Consent Mode v2 and cookie banner fix | Jeiperd",
+    "description": "Free check: do Meta, Google or TikTok pixels fire before visitors choose? I fix Google Tag Manager, Consent Mode v2 and your CMP. Book a 15-min call."
   },
   "/es/correccion-consentimiento/": {
-    "title": "Corrección de Consent Mode v2 y cookies a precio fijo",
-    "description": "Revisión gratis: ¿Meta, Google o TikTok se disparan antes de que el visitante elija? Corrijo Google Tag Manager, Consent Mode v2 y su CMP. Desde US$600."
+    "title": "Corrección de Consent Mode v2 y cookies | Jeiperd",
+    "description": "Revisión gratis: ¿Meta, Google o TikTok se disparan antes de que el visitante elija? Corrijo Google Tag Manager, Consent Mode v2 y su CMP. Agende 15 min."
   },
   "/es/": {
-    "title": "Corrección de Consent Mode v2 y cookies a precio fijo",
-    "description": "Revisión gratis: ¿Meta, Google o TikTok se disparan antes de que el visitante elija? Corrijo Google Tag Manager, Consent Mode v2 y su CMP. Desde US$600."
+    "title": "Corrección de Consent Mode v2 y cookies | Jeiperd",
+    "description": "Revisión gratis: ¿Meta, Google o TikTok se disparan antes de que el visitante elija? Corrijo Google Tag Manager, Consent Mode v2 y su CMP. Agende 15 min."
   },
   "/privacy/": {
     "title": "Privacy policy · Consent Mode v2 fix service",
@@ -30,5 +30,13 @@
   "/es/terminos/": {
     "title": "Términos de la corrección de Consent Mode v2 y cookies",
     "description": "Términos de la corrección a precio fijo: configuración técnica de Google Tag Manager, Consent Mode v2 y su CMP, 50 % al empezar. No es asesoría legal."
+  },
+  "/consent-monitoring/": {
+    "title": "Cookie consent monitoring for websites | Jeiperd",
+    "description": "Weekly scan of your verified site for trackers that fire before consent or after Reject. Basic US$49 or Plus US$99 a month, no lock-in. Book a 15-min call."
+  },
+  "/es/monitoreo-consentimiento/": {
+    "title": "Monitoreo de consentimiento de cookies | Jeiperd",
+    "description": "Escaneo semanal de su sitio: trackers que cargan antes de elegir o tras Rechazar. Básico US$49 o Plus US$99 al mes, sin permanencia. Agende 15 minutos."
   }
 }

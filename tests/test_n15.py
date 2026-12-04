@@ -30,8 +30,8 @@ def ratio(a, b):
 
 PARES = {
     # claro
-    "texto": ("#17131f", "#faf6ef"), "texto tarjeta": ("#17131f", "#ffffff"), "apagado": ("#574f5e", "#faf6ef"), "apagado tarjeta": ("#574f5e", "#ffffff"),
-    "enlace": ("#6a3d91", "#faf6ef"), "enlace tarjeta": ("#6a3d91", "#ffffff"), "peligro": ("#a3271a", "#ffffff"), "correcto": ("#1d6b4a", "#ffffff"),
+    "texto": ("#17131f", "#f6f5f9"), "texto tarjeta": ("#17131f", "#ffffff"), "apagado": ("#574f5e", "#f6f5f9"), "apagado tarjeta": ("#574f5e", "#ffffff"),
+    "enlace": ("#6a3d91", "#f6f5f9"), "enlace tarjeta": ("#6a3d91", "#ffffff"), "peligro": ("#a3271a", "#ffffff"), "correcto": ("#1d6b4a", "#ffffff"),
     "botón": ("#ffffff", "#2a1838"),
     # cabecera (hallmark)
     "héroe": ("#f6eefb", "#22132f"), "héroe apagado": ("#d8c9e3", "#22132f"), "héroe pista": ("#d8c9e3", "#2f1c40"), "chip rojo": ("#22132f", "#ff8a6b"),

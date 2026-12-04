@@ -41,9 +41,9 @@ T = {
         "path": "/consent-fix/", "other": "/es/correccion-consentimiento/", "ol": "Español",
         "title": "Cookie banner and Consent Mode v2 fix · free check, fixed price",
         "desc": "Free one-page check you run on your own site: do Meta, Google or TikTok fire before visitors choose? If so, I fix it at a fixed price: Google Tag Manager, Consent Mode v2 and your consent manager set up right.",
-        "skip": "Skip to content", "tag": "N15 · Consent fix",
-        "h1": "Your Meta and Google pixels fire before visitors click “Accept”. I fix that.",
-        "hero": "Run the free one-page check on your own site. If it finds trackers loading before the choice, a hidden “Reject” or Consent Mode granted by default, I fix it for a fixed price: Google Tag Manager, Consent Mode v2 and your consent manager (CMP) set up right. No new subscription.",
+        "skip": "Skip to content", "tag": "Jeremy López · Jeiperd Solutions",
+        "h1": "Consent Mode v2 and cookie banner fix for your website",
+        "hero": "Do your Meta and Google pixels fire before visitors click “Accept”? Run the free one-page check on your own site. If it finds trackers loading before the choice, a hidden “Reject” or Consent Mode granted by default, I fix it for a fixed price: Google Tag Manager, Consent Mode v2 and your consent manager (CMP) set up right. No new subscription.",
         "cta": "Run the free check", "cta2": "Book 15 minutes",
         "linea_h": "The click line: what loads before and after the visitor chooses",
         "linea_n": "Real measurement by the PP10 scanner on its demo store (fake IDs, from 127.0.0.1), “accept” scenario: requests and cookies per provider before and after the click.",
@@ -86,15 +86,15 @@ T = {
                 ("Do you need my passwords?", "No. You give me a Google Tag Manager user and access to your CMP, with the minimum role, and remove it when we finish."),
                 ("Is this legal advice?", "No. I show what a browser sees and fix the technical setup. What your privacy policy should say is for your lawyer or DPO.")],
         "legal_terms": "Terms", "legal_privacy": "Privacy", "contacto": "Contact",
-        "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)", "volver": "Back to the main page",
+        "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)", "volver": "Back to the main page", "mon_mas": "Consent monitoring: what the weekly scan checks",
     },
     "es": {
         "path": "/es/correccion-consentimiento/", "other": "/consent-fix/", "ol": "English",
         "title": "Corrección de cookies y Consent Mode v2 · revisión gratis, precio fijo",
         "desc": "Revisión gratuita de una página que usted ejecuta en su propio sitio: ¿Meta, Google o TikTok se disparan antes de que el visitante elija? Si es así, lo corrijo a precio fijo: Google Tag Manager, Consent Mode v2 y su gestor de consentimiento bien configurados.",
-        "skip": "Saltar al contenido", "tag": "N15 · Corrección de consentimiento",
-        "h1": "Sus píxeles de Meta y Google se disparan antes de que el visitante pulse «Aceptar». Yo lo corrijo.",
-        "hero": "Ejecute la revisión gratuita de una página en su propio sitio. Si encuentra trackers que cargan antes de elegir, un «Rechazar» escondido o Consent Mode concedido por defecto, lo corrijo a precio fijo: Google Tag Manager, Consent Mode v2 y su gestor de consentimiento (CMP) bien configurados. Sin otra suscripción.",
+        "skip": "Saltar al contenido", "tag": "Jeremy López · Jeiperd Solutions",
+        "h1": "Corrección de Consent Mode v2 y del banner de cookies de su web",
+        "hero": "¿Sus píxeles de Meta y Google se disparan antes de que el visitante pulse «Aceptar»? Ejecute la revisión gratuita de una página en su propio sitio. Si encuentra trackers que cargan antes de elegir, un «Rechazar» escondido o Consent Mode concedido por defecto, lo corrijo a precio fijo: Google Tag Manager, Consent Mode v2 y su gestor de consentimiento (CMP) bien configurados. Sin otra suscripción.",
         "cta": "Hacer la revisión gratis", "cta2": "Agenda 15 minutos",
         "linea_h": "La línea del clic: qué carga antes y después de que el visitante elija",
         "linea_n": "Medición real del escáner de PP10 en su tienda demo (identificadores falsos, desde 127.0.0.1), escenario «aceptar»: peticiones y cookies por proveedor antes y después del clic.",
@@ -137,9 +137,76 @@ T = {
                 ("¿Necesita mis contraseñas?", "No. Me da un usuario de Google Tag Manager y acceso a su CMP, con el rol mínimo, y lo quita al terminar."),
                 ("¿Esto es asesoría legal?", "No. Muestro lo que ve un navegador y corrijo la configuración técnica. Lo que debe decir su política de privacidad es cosa de su abogado o DPO.")],
         "legal_terms": "Términos", "legal_privacy": "Privacidad", "contacto": "Contacto",
-        "foot": "Jeremy López · Jeiperd Solutions · República Dominicana (UTC-4)", "volver": "Volver a la página principal",
+        "foot": "Jeremy López · Jeiperd Solutions · República Dominicana (UTC-4)", "volver": "Volver a la página principal", "mon_mas": "Monitoreo de consentimiento: qué revisa el escaneo semanal",
     },
 }
+
+
+# Página propia del monitoreo (producto aparte en Creem). Solo hechos del repo: correccion/monitor.py, negocio/TERMINOS-*.md,
+# negocio/CREEM-PRODUCTOS.md, PRIVACIDAD-*.md y la demo sin red (verificacion/monitor_demo.json, README).
+CREEM = json.loads((ROOT / "negocio" / "creem-links.json").read_text(encoding="utf-8"))
+creem_url = lambda nombre: next(l["url"] for l in CREEM if l["nombre"] == nombre)  # noqa: E731
+MON = {
+    "en": {"path": "/consent-monitoring/", "h1": "Cookie consent monitoring: weekly scans for trackers that fire before consent",
+           "intro": "A scheduled scan of your verified site that checks every week whether a marketing tracker loads before the visitor chooses, or keeps loading after “Reject”. It catches what breaks after the fix: a new plugin, a tag pasted into the theme, a change in Google Tag Manager. Monthly, no lock-in.",
+           "cta": "Start Basic for US$49 a month", "o": "or", "plus": "Plus for US$99 a month", "cal": "book 15 minutes",
+           "planes_h": "Plans", "planes": [("Basic · US$49/month", "Weekly scan of 1 verified site."), ("Plus · US$99/month", "Weekly scan of up to 3 domains, with alerts.")],
+           "que_h": "What each scan checks", "que": [
+               "A new marketing tracker loading before consent, with no interaction with the banner, with and without the browser's GPC signal.",
+               "A new finding compared with the previous scan, such as Consent Mode granted by default or a hidden “Reject”.",
+               "Trackers that keep loading after the visitor rejects.",
+               "Findings resolved since the previous scan."],
+           "como_h": "How it starts", "como": [
+               "Written authorization from the site owner.",
+               "You publish an ownership token on your site: a meta tag named n15-verificacion or the file /.well-known/n15-verificacion.txt. Without the token, nothing is scanned.",
+               "Each scan is saved with its date in your site's history and compared with the previous one.",
+               "When a new tracker appears before consent, you get an email alert."],
+           "demo_h": "Tested on the PP10 demo store", "demo_p": "Offline demo with the two real scans PP10 made of its demo store: going from broken to fixed shows 7 findings resolved; going back from fixed to broken raises 6 alerts of new trackers before consent.",
+           "terms_h": "Terms", "terms": ["Monthly, no lock-in: cancel by email and billing stops the following month.", "Your access and scans are kept only while monitoring lasts and are deleted at the end.", "Payment through Creem, merchant of record."],
+           "no_h": "Not included", "no": ["Fixing what the scan finds: that is the fixed-price consent fix", "Server-side tagging, which a browser scan cannot see", "Scanning sites without the owner's authorization", "Legal advice or a promise of compliance"],
+           "fix": "Need the fix first? Consent Mode v2 and cookie banner fix", "volver": "Consent Mode v2 and cookie banner fix"},
+    "es": {"path": "/es/monitoreo-consentimiento/", "h1": "Monitoreo de consentimiento de cookies: escaneo semanal de trackers que se disparan antes de elegir",
+           "intro": "Un escaneo programado de su sitio verificado que revisa cada semana si algún tracker de marketing carga antes de que el visitante elija, o sigue cargando después de «Rechazar». Detecta lo que se rompe después de la corrección: un plugin nuevo, una etiqueta pegada en el tema, un cambio en Google Tag Manager. Mensual y sin permanencia.",
+           "cta": "Empezar Básico por US$49 al mes", "o": "o", "plus": "Plus por US$99 al mes", "cal": "agende 15 minutos",
+           "planes_h": "Planes", "planes": [("Básico · US$49/mes", "Escaneo semanal de 1 sitio verificado."), ("Plus · US$99/mes", "Escaneo semanal de hasta 3 dominios, con alertas.")],
+           "que_h": "Qué revisa cada escaneo", "que": [
+               "Un tracker de marketing nuevo que carga antes del consentimiento, sin tocar el banner, con y sin la señal GPC del navegador.",
+               "Un hallazgo nuevo frente al escaneo anterior, como Consent Mode concedido por defecto o un «Rechazar» escondido.",
+               "Trackers que siguen cargando después de que el visitante rechaza.",
+               "Hallazgos resueltos desde el escaneo anterior."],
+           "como_h": "Cómo empieza", "como": [
+               "Autorización por escrito del dueño del sitio.",
+               "Usted publica un token de propiedad en su sitio: una etiqueta meta llamada n15-verificacion o el archivo /.well-known/n15-verificacion.txt. Sin el token no se escanea nada.",
+               "Cada escaneo se guarda con su fecha en el historial de su sitio y se compara con el anterior.",
+               "Cuando aparece un tracker nuevo antes del consentimiento, recibe una alerta por correo."],
+           "demo_h": "Probado con la tienda demo de PP10", "demo_p": "Demo sin red con los dos escaneos reales que PP10 hizo de su tienda demo: pasar de la versión con fallos a la corregida muestra 7 hallazgos resueltos; volver de la corregida a la que falla genera 6 alertas de trackers nuevos antes del consentimiento.",
+           "terms_h": "Condiciones", "terms": ["Mensual y sin permanencia: se cancela por correo y el cobro se detiene el mes siguiente.", "Sus accesos y escaneos se guardan solo mientras dura el monitoreo y se borran al terminar.", "El pago se hace con Creem, comercio registrado."],
+           "no_h": "Lo que no incluye", "no": ["Corregir lo que encuentre el escaneo: eso es la corrección a precio fijo", "Etiquetado del lado del servidor, que un escaneo de navegador no ve", "Escanear sitios sin la autorización del dueño", "Asesoría legal ni promesa de cumplimiento"],
+           "fix": "¿Necesita antes la corrección? Corrección de Consent Mode v2 y del banner de cookies", "volver": "Corrección de Consent Mode v2 y cookies"},
+}
+
+
+def monitoreo(lang: str) -> str:
+    t, m, es = T[lang], MON[lang], lang == "es"
+    otro = "en" if es else "es"
+    ld = {"@context": "https://schema.org", "@type": "Service", "name": m["h1"], "description": m["intro"], "provider": {"@type": "Person", "name": "Jeremy López", "email": MAIL}}
+    lista = lambda xs: "".join(f"<li>{E(x)}</li>" for x in xs)  # noqa: E731
+    planes = "".join(f'<div class="plan"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in m["planes"])
+    return head(lang, m["h1"], m["intro"], m["path"]) + f"""<link rel="alternate" hreflang="en" href="{URL}{MON["en"]["path"]}"><link rel="alternate" hreflang="es" href="{URL}{MON["es"]["path"]}">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
+<body><a class="skip" href="#main">{t["skip"]}</a>
+<header class="hallmark"><div class="bar"><a class="tag" href="{t["path"]}">{E(m["volver"])}</a><a href="{MON[otro]["path"]}" hreflang="{otro}" lang="{otro}">{t["ol"]}</a></div>
+<div class="hero"><h1>{E(m["h1"])}</h1><p>{E(m["intro"])}</p>
+<p class="acciones"><a class="cta" href="{creem_url("Consent monitoring · Basic")}" rel="noopener">{E(m["cta"])}</a> <span>{m["o"]} <a href="{creem_url("Consent monitoring · Plus")}" rel="noopener">{E(m["plus"])}</a> · <a href="{CAL}">{m["cal"]}</a></span></p></div></header>
+<main id="main" class="wrap">
+<section id="comprar" aria-labelledby="h-planes"><h2 id="h-planes">{m["planes_h"]}</h2><div class="planes">{planes}</div></section>
+<section aria-labelledby="h-que"><h2 id="h-que">{m["que_h"]}</h2><ul>{lista(m["que"])}</ul></section>
+<section aria-labelledby="h-como"><h2 id="h-como">{m["como_h"]}</h2><ol class="pasos">{lista(m["como"])}</ol></section>
+<section aria-labelledby="h-demo"><h2 id="h-demo">{m["demo_h"]}</h2><p class="lead">{E(m["demo_p"])}</p><p><a href="{PP10}{"/es/" if es else "/"}">PP10</a></p></section>
+<section aria-labelledby="h-terms"><h2 id="h-terms">{m["terms_h"]}</h2><ul>{lista(m["terms"])}</ul><h3>{m["no_h"]}</h3><ul class="no">{lista(m["no"])}</ul>
+<p><a href="{t["path"]}">{E(m["fix"])}</a></p></section>
+<section id="contacto" aria-labelledby="h-c"><h2 id="h-c">{t["contacto"]}</h2><p><a href="mailto:{MAIL}">{MAIL}</a> · <a href="{CAL}">{t["cta2"]}</a></p></section>
+</main><footer class="wrap"><p>{t["foot"]} · <a href="{LEGAL[lang]["terms"][0]}">{t["legal_terms"]}</a> · <a href="{LEGAL[lang]["privacy"][0]}">{t["legal_privacy"]}</a> · <a href="{REPO}">GitHub</a></p></footer></body></html>"""
 
 
 def head(lang, title, desc, path, extra=""):
@@ -219,16 +286,16 @@ def page(lang: str) -> str:
 <p>{t["copiar"]}</p><code class="codigo" id="codigo-marcador">{E(marcador(lang))}</code>
 <p class="aviso">{E(t["csp"])}</p>
 <h3>{t["demo_h"]}</h3><p class="lead">{E(t["demo_p"])}</p>
-<p class="acciones"><a class="cta" href="/tienda/mala/{tienda_q}">{t["ir_rota"]}</a><a class="cta sec" href="/tienda/corregida/{tienda_q}">{t["ir_bien"]}</a></p>
+<p class="acciones"><a class="cta sec" href="/tienda/mala/{tienda_q}">{t["ir_rota"]}</a><a class="cta sec" href="/tienda/corregida/{tienda_q}">{t["ir_bien"]}</a></p>
 {visto(lang, t)}
 <p class="limites">{E(t["limites"])}</p></section>
 <section aria-labelledby="h-fix"><h2 id="h-fix">{t["fix_h"]}</h2><ol class="pasos">{"".join(f"<li>{E(x)}</li>" for x in t["fix"])}</ol>
 <p><b>{t["ej_h"]}:</b> {ej}</p></section>
 <section id="cotizar" aria-labelledby="h-cot"><h2 id="h-cot">{t["cot_h"]}</h2><p class="lead">{E(t["cot_p"])}</p>
-<div class="cfg"><form id="cotizador" class="form-cfg">{form}<button class="cta" type="submit">{t["cot_btn"]}</button></form><dl class="cfg-out" aria-live="polite">{salida}</dl></div>
+<div class="cfg"><form id="cotizador" class="form-cfg">{form}<button class="cta sec" type="submit">{t["cot_btn"]}</button></form><dl class="cfg-out" aria-live="polite">{salida}</dl></div>
 <script type="application/json" id="datos-cotizador">{json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")}</script></section>
 <section aria-labelledby="h-price"><h2 id="h-price">{t["price_h"]}</h2><div class="planes">{planes}</div><p>{E(t["price_n"])}</p>
-<h3>{t["combo_h"]}</h3><div class="planes">{combos}</div></section>
+<p><a href="{MON[lang]["path"]}">{t["mon_mas"]}</a></p><h3>{t["combo_h"]}</h3><div class="planes">{combos}</div></section>
 <section aria-labelledby="h-guias"><h2 id="h-guias">{t["guias_h"]}</h2><p class="lead">{E(t["guias_p"])}</p><ul class="guias">{guias}</ul></section>
 <section aria-labelledby="h-no"><h2 id="h-no">{t["no_h"]}</h2><ul class="no">{"".join(f"<li>{E(x)}</li>" for x in t["nohago"])}</ul></section>
 <section aria-labelledby="h-faq"><h2 id="h-faq">{t["faq_h"]}</h2>{faq}</section>
@@ -307,11 +374,15 @@ def main():
             (SITE / r / "index.html").write_text(page(lang), encoding="utf-8")
         for clave in ("terms", "privacy"):
             (SITE / LEGAL[lang][clave][0].strip("/") / "index.html").write_text(legal(lang, clave), encoding="utf-8")
+    for lang in ("en", "es"):
+        destino = SITE / MON[lang]["path"].strip("/") / "index.html"
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(monitoreo(lang), encoding="utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /tienda/\nSitemap: {URL}/sitemap.xml\n", encoding="utf-8")
-    rutas = ("/consent-fix/", "/es/correccion-consentimiento/", "/terms/", "/privacy/", "/es/terminos/", "/es/privacidad/")
+    rutas = ("/consent-fix/", "/es/correccion-consentimiento/", MON["en"]["path"], MON["es"]["path"], "/terms/", "/privacy/", "/es/terminos/", "/es/privacidad/")
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                       + "".join(f"<url><loc>{URL}{p}</loc></url>" for p in rutas) + "</urlset>\n", encoding="utf-8")
-    (SITE / "llms.txt").write_text(f"# N15 · Cookie banner and Consent Mode v2 fix\n\n> {T['en']['desc']}\n\n- English: {URL}/consent-fix/\n- Español: {URL}/es/correccion-consentimiento/\n- Code: {REPO}\n- Proof (PP10 scanner): {PP10}/\n", encoding="utf-8")
+    (SITE / "llms.txt").write_text(f"# N15 · Cookie banner and Consent Mode v2 fix\n\n> {T['en']['desc']}\n\n- English: {URL}/consent-fix/\n- Español: {URL}/es/correccion-consentimiento/\n- Consent monitoring: {URL}{MON['en']['path']}\n- Code: {REPO}\n- Proof (PP10 scanner): {PP10}/\n", encoding="utf-8")
     print("site/ listo:", sum(1 for _ in SITE.rglob("*") if _.is_file()), "archivos")
 
 

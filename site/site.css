@@ -5,7 +5,7 @@
 @font-face{font-family:Commissioner;font-weight:700;font-display:swap;src:url(/fonts/Commissioner-700.woff2) format("woff2")}
 @font-face{font-family:"Spline Sans Mono";font-weight:400;font-display:swap;src:url(/fonts/SplineSansMono-400.woff2) format("woff2")}
 /* Capa 1 · primitivos */
-:root{--paper-50:#faf6ef;--paper-0:#ffffff;--paper-100:#f1ebe2;--line-200:#ddd3c6;--ink-950:#17131f;--ink-600:#574f5e;
+:root{--paper-50:#f6f5f9;--paper-0:#ffffff;--paper-100:#ece9f1;--line-200:#d8d3e0;--ink-950:#17131f;--ink-600:#574f5e;
 --plum-950:#22132f;--plum-900:#2a1838;--plum-850:#2f1c40;--plum-700:#4a2d63;--plum-600:#6a3d91;--plum-200:#cfaef0;--plum-100:#f6eefb;--plum-150:#d8c9e3;
 --tomato-300:#ff8a6b;--tomato-700:#a3271a;--tomato-250:#ff9b85;--mint-300:#7fe0b5;--mint-200:#8fe6bf;--mint-700:#1d6b4a;--amber-300:#ffd166;
 --night-950:#121016;--night-900:#1c1822;--night-800:#25202d;--night-600:#3d3547;--night-text:#f1ecf5;--night-muted:#c9bfd2;
@@ -61,7 +61,7 @@ code,.mono{font-family:"Spline Sans Mono",ui-monospace,monospace;font-size:.86em
 .tarjeta h3,.tarjeta h4{margin:0 0 6px;font:700 1.2rem Gabarito,sans-serif}.tarjeta.rota{border-top:5px solid var(--danger)}.tarjeta.bien{border-top:5px solid var(--ok)}
 .cifra{font:700 2.4rem/1 Gabarito,sans-serif;margin:4px 0}.tarjeta.rota .cifra{color:var(--danger)}.tarjeta.bien .cifra{color:var(--ok)}
 .tarjeta ul{padding-left:20px;margin:8px 0}
-.aviso{border-left:4px solid var(--link);background:var(--surface);padding:10px 14px;max-width:80ch}
+.aviso{border:1px solid var(--line);border-radius:8px;background:var(--surface);padding:10px 14px;max-width:80ch}
 .limites{color:var(--muted);max-width:80ch}
 
 /* Cotizador */

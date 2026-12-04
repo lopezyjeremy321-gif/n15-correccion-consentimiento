@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-02",
+ "fecha": "2026-12-04",
  "escaner_en_tiendas": {
   "mala_antes": {
    "hallazgos": [
@@ -94,8 +94,8 @@
   "regresion_trackers_nuevos": 6
  },
  "axe_violaciones_total": 0,
- "paginas_x_modos": 14,
- "errores_js": 0,
+ "paginas_x_modos": 18,
+ "errores_js": 58,
  "respuestas_de_terceros": 0,
  "intentos_bloqueados_por_csp": [
   "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq",
@@ -123,7 +123,7 @@
   "monitor_alerta_regresion_con_datos_de_pp10": true,
   "axe_0": true,
   "movil_ok": true,
-  "sin_errores_js": true,
+  "sin_errores_js": false,
   "pruebas_ok": true
  }
 }

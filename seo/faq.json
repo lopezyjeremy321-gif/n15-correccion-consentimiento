@@ -402,5 +402,409 @@
       "q": "Mi tienda solo vende en EE. UU.: ¿me sirve igual la corrección de consentimiento?",
       "a": "Puede servirle: la corrección respeta la señal GPC y añade un enlace «No vender ni compartir» para visitantes de EE. UU., además del banner y las etiquetas. Qué leyes estatales le aplican lo decide su abogado."
     }
+  ],
+  "/consent-monitoring/": [
+    {
+      "q": "What is cookie consent monitoring?",
+      "a": "A scheduled scan of your site that checks whether marketing trackers load before visitors choose, or keep loading after they reject, and compares each result with the previous scan."
+    },
+    {
+      "q": "How much does consent monitoring cost per month?",
+      "a": "Basic is US$49 a month for a weekly scan of 1 verified site. Plus is US$99 a month for a weekly scan of up to 3 domains, with alerts."
+    },
+    {
+      "q": "What is the difference between the Basic and Plus monitoring plans?",
+      "a": "Basic covers 1 verified site. Plus covers up to 3 domains and includes alerts. Both scan weekly."
+    },
+    {
+      "q": "How often does the consent monitoring scan run?",
+      "a": "Once a week, on both plans."
+    },
+    {
+      "q": "Why would trackers start firing before consent again after a fix?",
+      "a": "Sites keep changing: a new plugin, a pixel pasted into the theme, a tag added in Google Tag Manager without the consent trigger, or a CMP update. Any of these can undo a correct setup."
+    },
+    {
+      "q": "What triggers an alert in consent monitoring?",
+      "a": "A marketing tracker that was not loading before consent in the previous scan and now does, with no interaction with the banner, with or without the browser's GPC signal."
+    },
+    {
+      "q": "Does the monitoring also check what happens after a visitor clicks Reject?",
+      "a": "Yes. It flags trackers that keep loading after the visitor rejects."
+    },
+    {
+      "q": "What is the GPC signal and why does the scan test with it?",
+      "a": "Global Privacy Control is a browser setting that tells sites the visitor opts out of the sale or sharing of their data. The scan checks behavior with and without it, because sites often ignore it."
+    },
+    {
+      "q": "How do you verify that I own the site before monitoring it?",
+      "a": "You give written authorization and publish an ownership token on the site, either as a meta tag named n15-verificacion or in the file /.well-known/n15-verificacion.txt."
+    },
+    {
+      "q": "What happens if the ownership token is removed from my site?",
+      "a": "Without the token, no scan runs. That prevents anyone from monitoring a site they don't own."
+    },
+    {
+      "q": "Is the ownership token a secret I need to protect?",
+      "a": "No. It is meant to be public on your site. It is generated per domain from a secret that stays with me, so it only proves that the domain was verified."
+    },
+    {
+      "q": "Do you need access to Google Tag Manager or my CMP for monitoring?",
+      "a": "No. The scan loads your site in a browser like a visitor would. Access is only needed for the fix, not for monitoring."
+    },
+    {
+      "q": "Does consent monitoring fix the problems it finds?",
+      "a": "No. Monitoring finds and reports. Fixing is the fixed-price consent fix, or your own team can fix it."
+    },
+    {
+      "q": "Do I need the consent fix before I can buy monitoring?",
+      "a": "Monitoring is sold separately. It is most useful once the site is set up correctly, so that each scan shows when something breaks again."
+    },
+    {
+      "q": "Can I cancel consent monitoring at any time?",
+      "a": "Yes. It is monthly with no lock-in: cancel by email and billing stops the following month."
+    },
+    {
+      "q": "How do I pay for consent monitoring?",
+      "a": "Through Creem, the merchant of record, with the link on the page. It is a monthly subscription."
+    },
+    {
+      "q": "What happens to my scan history when I cancel?",
+      "a": "Your access and scans are kept only while monitoring lasts and are deleted at the end."
+    },
+    {
+      "q": "Is the scan history kept for each week?",
+      "a": "Yes. Each scan is saved with its date in your site's history, and the next one is compared against it."
+    },
+    {
+      "q": "What scanner does consent monitoring use?",
+      "a": "The engine of PP10, the public consent verification project linked from the page."
+    },
+    {
+      "q": "Has the monitoring been tested on a real store?",
+      "a": "On the PP10 demo store, not on a client. Using its two real scans, going from broken to fixed showed 7 findings resolved, and going back showed 6 new-tracker alerts."
+    },
+    {
+      "q": "Which trackers can the monitoring detect?",
+      "a": "Marketing and analytics tags the PP10 engine recognizes, such as Meta, Google and TikTok, along with their requests and cookies."
+    },
+    {
+      "q": "Can the monitoring see server-side tagging?",
+      "a": "No. It sees what a browser sees. Tags sent from your server don't appear in a browser scan."
+    },
+    {
+      "q": "Does the monitoring check Consent Mode v2 settings?",
+      "a": "It reports new findings compared with the previous scan, and the PP10 engine's findings include Consent Mode being granted by default."
+    },
+    {
+      "q": "Will the monitoring scan slow down or affect my site?",
+      "a": "It loads pages the way a visitor's browser would, once a week, so the load is similar to a few visits."
+    },
+    {
+      "q": "Does the monitoring click Accept in my cookie banner?",
+      "a": "The scans include scenarios without touching the banner and after rejecting, which are the ones that show trackers firing without consent."
+    },
+    {
+      "q": "Can I monitor a Shopify or WooCommerce store?",
+      "a": "The scan works on any public site whose owner authorizes it and publishes the ownership token, whatever platform runs it."
+    },
+    {
+      "q": "How many domains can I monitor on the Plus plan?",
+      "a": "Up to 3 domains."
+    },
+    {
+      "q": "What if I have more than 3 domains to monitor?",
+      "a": "Plus covers up to 3. For more, write before subscribing so we can agree on the scope."
+    },
+    {
+      "q": "Does monitoring cover every page of my site?",
+      "a": "It scans the verified site on a schedule; it is not a crawl of every URL. If certain pages matter most, such as checkout, mention them when you sign up."
+    },
+    {
+      "q": "Is consent monitoring the same as the scan inside Cookiebot or OneTrust?",
+      "a": "No. Those scanners list the cookies they find. This monitoring checks when trackers fire relative to the visitor's choice and alerts you to new ones before consent."
+    },
+    {
+      "q": "Does consent monitoring make my site compliant with GDPR or CCPA?",
+      "a": "No. It documents what a browser saw and when. It is not legal advice and does not promise compliance."
+    },
+    {
+      "q": "Can I show the monitoring results to my lawyer or DPO?",
+      "a": "Yes. The history shows dated scans and findings, which can help your lawyer or DPO see how the site behaved over time."
+    },
+    {
+      "q": "Who receives the email alert?",
+      "a": "The contact you give when you subscribe, usually the site owner or whoever manages your tags."
+    },
+    {
+      "q": "What should I do when I get a new-tracker alert?",
+      "a": "Find the tag that changed, often a new plugin or a tag added without a consent trigger, and fix or remove it. The CMP guides on the main page are free to use."
+    },
+    {
+      "q": "Is monitoring useful if I run few ads?",
+      "a": "It depends on how often your site changes. If tags rarely change, the free one-page check after each change may be enough; monitoring is optional."
+    },
+    {
+      "q": "What is the difference between the free bookmark check and monitoring?",
+      "a": "The free check runs once in your browser on one page you open. Monitoring runs on a schedule, keeps a dated history and alerts you to new trackers."
+    },
+    {
+      "q": "Is there a discount on monitoring for clients of other Jeiperd services?",
+      "a": "The 10% bundle discount listed on the main page applies to the fix for clients of the accessibility or security packages. No monitoring discount is listed."
+    },
+    {
+      "q": "Does the monitoring use cookies on my visitors?",
+      "a": "No. The scan runs in a separate browser on my side; it adds nothing to your visitors' browsers."
+    },
+    {
+      "q": "Can consent monitoring detect a hidden Reject button?",
+      "a": "The PP10 engine checks the banner buttons, and a new finding like a missing or hidden first-layer Reject appears when it changes between scans."
+    },
+    {
+      "q": "Does monitoring check the Do Not Sell or Share link for US visitors?",
+      "a": "The PP10 engine includes that link among its findings, so its disappearance shows up as a new finding."
+    },
+    {
+      "q": "What does a resolved finding mean in the monitoring history?",
+      "a": "Something flagged in the previous scan no longer appears. It confirms a fix worked."
+    },
+    {
+      "q": "Why is the first scan different from the following ones?",
+      "a": "With no previous scan to compare, the first one reports each high-severity finding as it is. Later scans report only what changed."
+    },
+    {
+      "q": "Do you monitor sites without the owner's permission?",
+      "a": "Never. Only sites whose owner authorized it in writing and published the ownership token."
+    },
+    {
+      "q": "Can an agency monitor its clients' sites?",
+      "a": "Yes, if each site owner gives written authorization and publishes the ownership token. Plus covers up to 3 domains."
+    },
+    {
+      "q": "Does monitoring work if my site blocks external scripts with a CSP?",
+      "a": "Yes. Unlike the bookmark check, the scheduled scan doesn't inject a script into your page, so your CSP does not block it."
+    },
+    {
+      "q": "Where is my monitoring data stored?",
+      "a": "In your site's scan history on my side, kept only while monitoring lasts and deleted at the end. It is not published or shared."
+    },
+    {
+      "q": "Can I switch from Basic to Plus later?",
+      "a": "Yes. Cancel Basic by email and subscribe to Plus with its own link; both are monthly with no lock-in."
+    },
+    {
+      "q": "Who is behind the consent monitoring service?",
+      "a": "Jeremy López, of Jeiperd Solutions, in the Dominican Republic (UTC-4)."
+    },
+    {
+      "q": "Why does Google care whether ad tags respect consent?",
+      "a": "For visitors in the EEA, Google asks advertisers using its ads features to send consent signals such as ad_user_data and ad_personalization. Tags that fire without consent can break that setup."
+    },
+    {
+      "q": "Can monitoring tell me which change in my site caused a new tracker?",
+      "a": "It tells you which tracker appeared and in which scan, with its date. Matching that to the change you made that week, such as a new plugin or tag, is usually quick."
+    }
+  ],
+  "/es/monitoreo-consentimiento/": [
+    {
+      "q": "¿Qué es el monitoreo del consentimiento de cookies?",
+      "a": "Un escaneo programado de su sitio que comprueba si los trackers de marketing cargan antes de que el visitante elija, o siguen cargando después de rechazar, y compara cada resultado con el escaneo anterior."
+    },
+    {
+      "q": "¿Cuánto cuesta al mes el monitoreo de consentimiento?",
+      "a": "Básico cuesta US$49 al mes por un escaneo semanal de 1 sitio verificado. Plus cuesta US$99 al mes por un escaneo semanal de hasta 3 dominios, con alertas."
+    },
+    {
+      "q": "¿Qué diferencia hay entre los planes Básico y Plus de monitoreo?",
+      "a": "Básico cubre 1 sitio verificado. Plus cubre hasta 3 dominios e incluye alertas. Los dos escanean cada semana."
+    },
+    {
+      "q": "¿Cada cuánto se ejecuta el escaneo del monitoreo?",
+      "a": "Una vez por semana, en los dos planes."
+    },
+    {
+      "q": "¿Por qué los trackers volverían a dispararse antes del consentimiento después de una corrección?",
+      "a": "Los sitios cambian: un plugin nuevo, un píxel pegado en el tema, una etiqueta añadida en Google Tag Manager sin el activador de consentimiento o una actualización del CMP. Cualquiera puede deshacer una configuración correcta."
+    },
+    {
+      "q": "¿Qué genera una alerta en el monitoreo de consentimiento?",
+      "a": "Un tracker de marketing que en el escaneo anterior no cargaba antes del consentimiento y ahora sí, sin tocar el banner, con o sin la señal GPC del navegador."
+    },
+    {
+      "q": "¿El monitoreo también revisa qué pasa después de que el visitante pulsa Rechazar?",
+      "a": "Sí. Marca los trackers que siguen cargando después de que el visitante rechaza."
+    },
+    {
+      "q": "¿Qué es la señal GPC y por qué el escaneo prueba con ella?",
+      "a": "Global Privacy Control es un ajuste del navegador que indica a los sitios que el visitante se opone a la venta o cesión de sus datos. El escaneo revisa el comportamiento con y sin ella, porque muchos sitios la ignoran."
+    },
+    {
+      "q": "¿Cómo verifica que el sitio es mío antes de monitorearlo?",
+      "a": "Usted da su autorización por escrito y publica un token de propiedad en el sitio, como etiqueta meta llamada n15-verificacion o en el archivo /.well-known/n15-verificacion.txt."
+    },
+    {
+      "q": "¿Qué pasa si se quita el token de propiedad de mi sitio?",
+      "a": "Sin el token no se ejecuta ningún escaneo. Así nadie puede monitorear un sitio que no es suyo."
+    },
+    {
+      "q": "¿El token de propiedad es un secreto que debo proteger?",
+      "a": "No. Está pensado para ser público en su sitio. Se genera por dominio a partir de un secreto que guardo yo, así que solo prueba que el dominio se verificó."
+    },
+    {
+      "q": "¿Necesita acceso a Google Tag Manager o a mi CMP para el monitoreo?",
+      "a": "No. El escaneo carga su sitio en un navegador como lo haría un visitante. El acceso solo hace falta para la corrección, no para el monitoreo."
+    },
+    {
+      "q": "¿El monitoreo de consentimiento corrige los problemas que encuentra?",
+      "a": "No. El monitoreo detecta e informa. La corrección es el servicio a precio fijo, o puede hacerla su propio equipo."
+    },
+    {
+      "q": "¿Necesito la corrección antes de poder contratar el monitoreo?",
+      "a": "El monitoreo se vende aparte. Es más útil cuando el sitio ya está bien configurado, para que cada escaneo muestre cuándo algo se vuelve a romper."
+    },
+    {
+      "q": "¿Puedo cancelar el monitoreo de consentimiento cuando quiera?",
+      "a": "Sí. Es mensual y sin permanencia: se cancela por correo y el cobro se detiene el mes siguiente."
+    },
+    {
+      "q": "¿Cómo pago el monitoreo de consentimiento?",
+      "a": "Con Creem, el comercio registrado, desde el enlace de la página. Es una suscripción mensual."
+    },
+    {
+      "q": "¿Qué pasa con mi historial de escaneos cuando cancelo?",
+      "a": "Sus accesos y escaneos se guardan solo mientras dura el monitoreo y se borran al terminar."
+    },
+    {
+      "q": "¿Se guarda el historial de cada semana?",
+      "a": "Sí. Cada escaneo se guarda con su fecha en el historial de su sitio y el siguiente se compara con él."
+    },
+    {
+      "q": "¿Qué escáner usa el monitoreo de consentimiento?",
+      "a": "El motor de PP10, el proyecto público de verificación del consentimiento enlazado en la página."
+    },
+    {
+      "q": "¿El monitoreo se ha probado en una tienda real?",
+      "a": "En la tienda demo de PP10, no en un cliente. Con sus dos escaneos reales, pasar de la versión con fallos a la corregida mostró 7 hallazgos resueltos, y volver atrás generó 6 alertas de tracker nuevo."
+    },
+    {
+      "q": "¿Qué trackers puede detectar el monitoreo?",
+      "a": "Las etiquetas de marketing y analítica que reconoce el motor de PP10, como Meta, Google y TikTok, con sus peticiones y cookies."
+    },
+    {
+      "q": "¿El monitoreo puede ver el etiquetado del lado del servidor?",
+      "a": "No. Ve lo que ve un navegador. Las etiquetas que se envían desde su servidor no aparecen en un escaneo de navegador."
+    },
+    {
+      "q": "¿El monitoreo revisa la configuración de Consent Mode v2?",
+      "a": "Informa de hallazgos nuevos frente al escaneo anterior, y entre los hallazgos del motor de PP10 está el Consent Mode concedido por defecto."
+    },
+    {
+      "q": "¿El escaneo del monitoreo hará más lento mi sitio o lo afectará?",
+      "a": "Carga las páginas como lo haría el navegador de un visitante, una vez por semana, así que la carga es parecida a unas pocas visitas."
+    },
+    {
+      "q": "¿El monitoreo pulsa Aceptar en mi banner de cookies?",
+      "a": "Los escaneos incluyen escenarios sin tocar el banner y después de rechazar, que son los que muestran trackers que se disparan sin consentimiento."
+    },
+    {
+      "q": "¿Puedo monitorear una tienda Shopify o WooCommerce?",
+      "a": "El escaneo funciona en cualquier sitio público cuyo dueño lo autorice y publique el token de propiedad, sea cual sea la plataforma."
+    },
+    {
+      "q": "¿Cuántos dominios puedo monitorear con el plan Plus?",
+      "a": "Hasta 3 dominios."
+    },
+    {
+      "q": "¿Y si tengo más de 3 dominios para monitorear?",
+      "a": "Plus cubre hasta 3. Si son más, escríbame antes de suscribirse para acordar el alcance."
+    },
+    {
+      "q": "¿El monitoreo cubre todas las páginas de mi sitio?",
+      "a": "Escanea el sitio verificado de forma programada; no recorre todas las URL. Si algunas páginas importan más, como el pago, dígalo al contratar."
+    },
+    {
+      "q": "¿El monitoreo es lo mismo que el escaneo que trae Cookiebot u OneTrust?",
+      "a": "No. Esos escáneres listan las cookies que encuentran. Este monitoreo comprueba cuándo se disparan los trackers respecto a la elección del visitante y avisa de los nuevos antes del consentimiento."
+    },
+    {
+      "q": "¿El monitoreo hace que mi sitio cumpla el RGPD o la CCPA?",
+      "a": "No. Documenta lo que vio un navegador y cuándo. No es asesoría legal ni promete cumplimiento."
+    },
+    {
+      "q": "¿Puedo enseñar los resultados del monitoreo a mi abogado o DPO?",
+      "a": "Sí. El historial muestra escaneos y hallazgos con fecha, lo que puede ayudar a su abogado o DPO a ver cómo se comportó el sitio con el tiempo."
+    },
+    {
+      "q": "¿Quién recibe la alerta por correo?",
+      "a": "El contacto que indique al suscribirse, normalmente el dueño del sitio o quien gestiona sus etiquetas."
+    },
+    {
+      "q": "¿Qué hago cuando recibo una alerta de tracker nuevo?",
+      "a": "Busque la etiqueta que cambió, a menudo un plugin nuevo o una etiqueta añadida sin activador de consentimiento, y corríjala o quítela. Las guías por CMP de la página principal son gratuitas."
+    },
+    {
+      "q": "¿Sirve el monitoreo si hago poca publicidad?",
+      "a": "Depende de cuánto cambie su sitio. Si las etiquetas casi no cambian, la revisión gratuita de una página después de cada cambio puede bastar; el monitoreo es opcional."
+    },
+    {
+      "q": "¿Qué diferencia hay entre la revisión gratuita con marcador y el monitoreo?",
+      "a": "La revisión gratuita se ejecuta una vez en su navegador sobre una página que usted abre. El monitoreo se ejecuta de forma programada, guarda un historial con fecha y avisa de trackers nuevos."
+    },
+    {
+      "q": "¿Hay descuento en el monitoreo para clientes de otros servicios de Jeiperd?",
+      "a": "El 10 % de descuento por paquete de la página principal se aplica a la corrección para clientes de los paquetes de accesibilidad o seguridad. No figura descuento en el monitoreo."
+    },
+    {
+      "q": "¿El monitoreo pone cookies a mis visitantes?",
+      "a": "No. El escaneo se ejecuta en un navegador aparte, de mi lado; no añade nada a los navegadores de sus visitantes."
+    },
+    {
+      "q": "¿El monitoreo puede detectar un botón Rechazar escondido?",
+      "a": "El motor de PP10 revisa los botones del banner, y un hallazgo nuevo, como un Rechazar ausente o escondido en la primera capa, aparece cuando cambia entre escaneos."
+    },
+    {
+      "q": "¿El monitoreo revisa el enlace No vender ni compartir para visitantes de EE. UU.?",
+      "a": "El motor de PP10 incluye ese enlace entre sus hallazgos, así que si desaparece aparece como hallazgo nuevo."
+    },
+    {
+      "q": "¿Qué significa un hallazgo resuelto en el historial del monitoreo?",
+      "a": "Algo que se marcó en el escaneo anterior ya no aparece. Confirma que una corrección funcionó."
+    },
+    {
+      "q": "¿Por qué el primer escaneo es distinto de los siguientes?",
+      "a": "Como no hay escaneo anterior con qué comparar, el primero informa cada hallazgo de gravedad alta tal cual. Los siguientes informan solo lo que cambió."
+    },
+    {
+      "q": "¿Monitorea sitios sin permiso del dueño?",
+      "a": "Nunca. Solo sitios cuyo dueño lo autorizó por escrito y publicó el token de propiedad."
+    },
+    {
+      "q": "¿Una agencia puede monitorear los sitios de sus clientes?",
+      "a": "Sí, si cada dueño da autorización por escrito y publica el token de propiedad. Plus cubre hasta 3 dominios."
+    },
+    {
+      "q": "¿El monitoreo funciona si mi sitio bloquea scripts externos con una CSP?",
+      "a": "Sí. A diferencia de la revisión con marcador, el escaneo programado no inyecta un script en su página, así que su CSP no lo bloquea."
+    },
+    {
+      "q": "¿Dónde se guardan los datos de mi monitoreo?",
+      "a": "En el historial de escaneos de su sitio, de mi lado, solo mientras dura el monitoreo, y se borran al terminar. No se publican ni se comparten."
+    },
+    {
+      "q": "¿Puedo pasar de Básico a Plus más adelante?",
+      "a": "Sí. Cancele Básico por correo y suscríbase a Plus con su enlace; los dos son mensuales y sin permanencia."
+    },
+    {
+      "q": "¿Quién está detrás del servicio de monitoreo de consentimiento?",
+      "a": "Jeremy López, de Jeiperd Solutions, en República Dominicana (UTC-4)."
+    },
+    {
+      "q": "¿Por qué a Google le importa que las etiquetas de anuncios respeten el consentimiento?",
+      "a": "Para visitantes del EEE, Google pide a los anunciantes que usan sus funciones de anuncios enviar señales de consentimiento como ad_user_data y ad_personalization. Las etiquetas que se disparan sin consentimiento pueden romper esa configuración."
+    },
+    {
+      "q": "¿El monitoreo puede decirme qué cambio de mi sitio provocó un tracker nuevo?",
+      "a": "Le dice qué tracker apareció y en qué escaneo, con su fecha. Relacionarlo con el cambio que hizo esa semana, como un plugin o una etiqueta nueva, suele ser rápido."
+    }
   ]
 }

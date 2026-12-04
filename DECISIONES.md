@@ -28,3 +28,8 @@
 | Consent monitoring · Basic | US$49/mes | https://www.creem.io/payment/prod_7iR2i0Y0YX4rSQvvefefAq |
 | Consent monitoring · Plus | US$99/mes | https://www.creem.io/payment/prod_2QU7hZT4VGMseMd3SSsv6X |
 
+
+## 2026-12-04 · Página de monitoreo de consentimiento
+
+- Nueva página `/consent-monitoring/` (`/es/monitoreo-consentimiento/`) con los planes y enlaces de Creem de `negocio/creem-links.json`; 50 preguntas frecuentes por idioma.
+- Un solo botón principal por página (compras, tienda de demostración y cotizador en `cta sec`). Fondos crema y bordes laterales de color quitados; H1 con el servicio.
