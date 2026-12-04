@@ -1,18 +1,406 @@
 {
   "/": [
-    {"q": "How much does it cost to fix Meta and Google pixels that fire before cookie consent?", "a": "Essential is US$600 for 1 site, 1 consent manager and up to 2 marketing tags; Complete is US$1,000 and multi-domain or multi-language is US$1,500. It is a fixed price, 50% to start and 50% on delivery, at opening prices."},
-    {"q": "Can I check for free whether my site loads trackers before the visitor accepts cookies?", "a": "Yes. A bookmark runs in your browser on the page you have open and reads the trackers, cookies, Consent Mode settings, banner buttons, Do Not Sell link and GPC signal; it clicks nothing and sends nothing. It covers one page at one moment."},
-    {"q": "Does the consent fix work with Cookiebot, OneTrust, CookieYes or Complianz?", "a": "Yes. Your existing consent manager is set up with Reject all on the first layer, the same size and style as Accept all, and there are free step-by-step guides for each of the four."},
-    {"q": "What does a Consent Mode v2 and Google Tag Manager fix include?", "a": "All four signals (ad_storage, analytics_storage, ad_user_data, ad_personalization) denied by default and updated by the visitor's click, plus consent triggers so Google Ads, Meta and TikTok fire only after the right choice. It is part of the US$1,000 Complete plan."},
-    {"q": "What report do I get after the cookie consent fix, and can I show it to my lawyer?", "a": "You get a before/after report in English and Spanish from the PP10 scanner to show your client or your lawyer. It documents what a browser saw and when; it does not promise compliance and is not legal advice."},
-    {"q": "Do I need a monthly subscription to keep cookie consent working after the fix?", "a": "No, monitoring is optional and costs US$49-99 a month: Basic is a weekly scan of 1 site, Plus a weekly scan of up to 3 domains with alerts."}
+    {
+      "q": "How much does it cost to fix Meta and Google pixels that fire before cookie consent?",
+      "a": "Essential is US$600 for 1 site, 1 consent manager and up to 2 marketing tags; Complete is US$1,000 and multi-domain or multi-language is US$1,500. It is a fixed price, 50% to start and 50% on delivery, at opening prices."
+    },
+    {
+      "q": "Can I check for free whether my site loads trackers before the visitor accepts cookies?",
+      "a": "Yes. A bookmark runs in your browser on the page you have open and reads the trackers, cookies, Consent Mode settings, banner buttons, Do Not Sell link and GPC signal; it clicks nothing and sends nothing. It covers one page at one moment."
+    },
+    {
+      "q": "Does the consent fix work with Cookiebot, OneTrust, CookieYes or Complianz?",
+      "a": "Yes. Your existing consent manager is set up with Reject all on the first layer, the same size and style as Accept all, and there are free step-by-step guides for each of the four."
+    },
+    {
+      "q": "What does a Consent Mode v2 and Google Tag Manager fix include?",
+      "a": "All four signals (ad_storage, analytics_storage, ad_user_data, ad_personalization) denied by default and updated by the visitor's click, plus consent triggers so Google Ads, Meta and TikTok fire only after the right choice. It is part of the US$1,000 Complete plan."
+    },
+    {
+      "q": "What report do I get after the cookie consent fix, and can I show it to my lawyer?",
+      "a": "You get a before/after report in English and Spanish from the PP10 scanner to show your client or your lawyer. It documents what a browser saw and when; it does not promise compliance and is not legal advice."
+    },
+    {
+      "q": "Do I need a monthly subscription to keep cookie consent working after the fix?",
+      "a": "No, monitoring is optional and costs US$49-99 a month: Basic is a weekly scan of 1 site, Plus a weekly scan of up to 3 domains with alerts."
+    },
+    {
+      "q": "How long does a cookie consent and Consent Mode fix take for a single website?",
+      "a": "The quote tool estimates 3 business days for Essential, 5 for Complete and 8 for multi-domain or multi-language. The exact timeline is agreed in writing before work starts."
+    },
+    {
+      "q": "Why does using Google Analytics or Google Ads move my quote to the Complete plan?",
+      "a": "Because Google tags need Consent Mode v2 with all four signals denied by default, and that setup is part of Complete at US$1,000. A single site with up to 2 non-Google marketing tags fits Essential at US$600."
+    },
+    {
+      "q": "What if my company has more than three domains or more than three site languages?",
+      "a": "Then the quote tool shows a custom plan instead of a price. The multi-domain or multi-language plan covers up to 3 domains or 3 languages; anything larger is quoted separately."
+    },
+    {
+      "q": "Is there a discount on the consent fix if I already pay for your accessibility or security service?",
+      "a": "Yes, clients of the accessibility package (N2) or the monthly security service (N4) get 10% off the fix. The quote tool applies it when you answer that question."
+    },
+    {
+      "q": "How does the 50% deposit for the consent fix work at checkout?",
+      "a": "Items marked 50% deposit are paid twice through Creem: once when we start and once on delivery of the before/after report, using the same payment link."
+    },
+    {
+      "q": "Will I get a proper invoice with tax handled when I pay for the consent fix?",
+      "a": "Yes. Checkout runs on Creem, which acts as merchant of record and handles tax and invoices. Prices are in US dollars."
+    },
+    {
+      "q": "Can I cancel consent monitoring whenever I want?",
+      "a": "Yes, monitoring is monthly with no lock-in. You cancel by email and billing stops the following month."
+    },
+    {
+      "q": "What does the optional consent monitoring actually check each week?",
+      "a": "A scheduled scan of your verified site that compares results over time and sends an email alert when a new tracker appears before consent. Basic covers 1 site; Plus covers up to 3 domains."
+    },
+    {
+      "q": "How do you confirm I own the domain before scanning or monitoring it?",
+      "a": "You give written authorization and publish a verification token on the domain, as a meta tag or a small file under /.well-known. Scans of client sites only happen after both steps."
+    },
+    {
+      "q": "What happens to my Google Tag Manager and CMP access once the fix is delivered?",
+      "a": "You remove the access and the removal is confirmed in writing as part of delivery. Reports and access are not published or shared, and are deleted at the end unless you sign up for monitoring."
+    },
+    {
+      "q": "What is not included in the fixed-price consent fix?",
+      "a": "Legal or DPO advice, writing your privacy policy, server-side tagging (quoted separately) and any changes you, your vendors or your plugins make after delivery."
+    },
+    {
+      "q": "Can you fix consent on a server-side Google Tag Manager container?",
+      "a": "Server-side tagging is outside the fixed-price scope and is quoted separately. The free bookmark can't see server-side tags either, so it needs a separate review."
+    },
+    {
+      "q": "Why does my Meta pixel keep firing after the visitor clicks Reject?",
+      "a": "Usually because a copy of the pixel is pasted in the theme or added by a plugin or app outside Google Tag Manager, or because the GTM tag has no consent condition. The fix moves every tag into GTM and removes the copies."
+    },
+    {
+      "q": "Do Meta, TikTok and LinkedIn tags read Google Consent Mode on their own?",
+      "a": "No. Consent Mode is read by Google tags; Meta, TikTok, LinkedIn, Pinterest and similar tags need their own marketing consent condition in Google Tag Manager, or they fire anyway."
+    },
+    {
+      "q": "What is the difference between Consent Mode basic and advanced?",
+      "a": "In basic mode Google tags don't load until the visitor consents. In advanced mode they load with the denied state and send limited cookieless pings. Which one suits your site is a decision to make with whoever handles your privacy policy."
+    },
+    {
+      "q": "What do ad_storage, analytics_storage, ad_user_data and ad_personalization each control?",
+      "a": "ad_storage covers advertising cookies, analytics_storage analytics cookies, ad_user_data whether user data is sent to Google for ads, and ad_personalization whether it can be used for personalized ads and remarketing."
+    },
+    {
+      "q": "What is the Global Privacy Control signal and does the fix make my site respect it?",
+      "a": "GPC is a browser setting that tells sites the visitor opts out of the sale or sharing of their data. The fix sets your site to honor it; whether a specific law requires that for you is a question for your lawyer."
+    },
+    {
+      "q": "Who sees the Do Not Sell or Share link that the fix adds?",
+      "a": "It is set up for US visitors. The free check only flags its absence when the page loads advertising tags."
+    },
+    {
+      "q": "Why should Reject all be on the first layer and look the same as Accept all?",
+      "a": "European data protection authorities have said refusing should be as easy as accepting, so a hidden or smaller Reject is a common problem. The fix puts both buttons on the first layer with the same size and style; this is not legal advice."
+    },
+    {
+      "q": "Why does the free check ask me to use a private browser window?",
+      "a": "Because if the page already stored a cookie choice, it no longer shows what loads before the visitor decides. A private window shows the first-visit state, which is what the check needs."
+    },
+    {
+      "q": "How can I test that clicking Reject really stops the trackers on my site?",
+      "a": "Click Reject in your banner, reload the page, run the bookmark again and press Check after rejecting. The first capture is kept in your own site's session storage so the two can be compared."
+    },
+    {
+      "q": "What if my website's security policy blocks the free consent bookmark?",
+      "a": "If your CSP blocks external scripts the bookmark can't run. Write to me and I'll check the site with your written authorization instead."
+    },
+    {
+      "q": "What is the PP10 scanner and how is it different from the free bookmark?",
+      "a": "PP10 is the full scanner I run on your site with your authorization: five scenarios, with and without GPC, and PDF reports in English and Spanish. The bookmark only sees one page at one moment."
+    },
+    {
+      "q": "Can I see a sample consent report before I pay for anything?",
+      "a": "Yes, the page links three sample PDFs made by PP10 on the demo store: the broken store report, the fixed store report and a two-page summary."
+    },
+    {
+      "q": "Is the store shown in the before and after demo a real client?",
+      "a": "No. Moda Guayacán is a made-up demo store with fake IDs, and in the published copy the CSP blocks Google, Meta and TikTok so nobody is tracked."
+    },
+    {
+      "q": "What problems did the checker find on the broken demo store?",
+      "a": "Six findings: marketing trackers before any choice, no Reject on the first layer, Consent Mode granted by default, trackers still present after reject, missing v2 signals and no Do Not Sell or Share link. The fixed store had zero."
+    },
+    {
+      "q": "Can I fix my cookie banner myself with your free guides instead of hiring you?",
+      "a": "Yes, the Cookiebot, OneTrust, CookieYes and Complianz guides are free to use. They cover the tag inventory, Consent Mode defaults, conditions for non-Google tags, the banner and how to check the result."
+    },
+    {
+      "q": "Why do Google Analytics cookies appear before the visitor clicks anything on my site?",
+      "a": "Usually Consent Mode defaults to granted, or a gtag snippet in the theme loads before the consent manager. The fix sets all four signals to denied before any Google tag and lets only the visitor's click change them."
+    },
+    {
+      "q": "Will my Google Ads and analytics numbers drop after the consent fix?",
+      "a": "Some numbers can drop, because visitors who reject are no longer tracked with cookies; that is the purpose of the fix. Sending the v2 signals correctly is what lets Google use the data of visitors who do consent."
+    },
+    {
+      "q": "Do you write or update my cookie policy and privacy policy text?",
+      "a": "No. The policy text, the legal basis for each use of data and compliance decisions belong to you and your legal adviser; I fix the technical setup."
+    },
+    {
+      "q": "I run an agency: can you fix consent tracking on a client's website?",
+      "a": "Yes, with the site owner's written authorization, and the before/after report in English and Spanish is made to be shown to your client. I don't check sites without the owner's permission."
+    },
+    {
+      "q": "What happens if a plugin adds a new tracking pixel after the fix is delivered?",
+      "a": "Changes made after delivery by you, your vendors or your plugins are outside the fix. Optional monitoring sends an email alert when a new tracker appears before consent."
+    },
+    {
+      "q": "Are you liable if my site gets a privacy fine after the consent fix?",
+      "a": "No. The draft terms exclude fines, penalties and lost campaign performance, and cap total liability at what you paid in the previous 12 months. The report documents what a browser saw; it is not a compliance promise."
+    },
+    {
+      "q": "Where are you based and in which languages do you work?",
+      "a": "I'm Jeremy López of Jeiperd Solutions in the Dominican Republic (UTC-4), and I work in English and Spanish. Reports come in both languages."
+    },
+    {
+      "q": "How do I get an exact price for fixing my site's consent setup?",
+      "a": "Answer the six questions in the quote tool on the page; it shows plan, price, discount and timeline, and its button opens an email with your answers. You can also book a 15-minute call."
+    },
+    {
+      "q": "What does Re-scan to confirm mean in the Essential plan?",
+      "a": "After the fix I scan the site again so the after result shows whether trackers still load before the choice. That after scan is compared with the before scan in the report."
+    },
+    {
+      "q": "What files do I receive when the consent fix is finished?",
+      "a": "The after scan, an alerts file and a differences file listing resolved findings, the PDF reports in English and Spanish, and written confirmation that my access was removed."
+    },
+    {
+      "q": "Does the Complete plan handle TikTok, LinkedIn and Google Ads tags together?",
+      "a": "Yes, Complete covers several marketing tags such as Google Ads, Meta and TikTok, each set in Google Tag Manager to fire only after the right consent choice."
+    },
+    {
+      "q": "What does the multi-language plan add for a site in English and Spanish?",
+      "a": "The consent banner and its copy in each language, and one scan per domain, for up to 3 domains or 3 languages. It costs US$1,500."
+    },
+    {
+      "q": "How many trackers and consent managers can the checker recognize?",
+      "a": "The engine reused from PP10 has signatures for 20 tracking providers and 8 consent managers, and the browser bookmark applies the same rules to a single capture."
+    },
+    {
+      "q": "Is the consent checker open source?",
+      "a": "Yes, the repository is published on GitHub under the MIT license, and the fonts are under SIL OFL 1.1."
+    },
+    {
+      "q": "Does this consent fix page use cookies or tracking pixels itself?",
+      "a": "No. The page uses no cookies, analytics or ad pixels and its fonts are served from the same site; you can check it with the bookmark."
+    },
+    {
+      "q": "What is the accessibility plus consent bundle?",
+      "a": "The WCAG 2.2 AA store package (N2) plus this consent fix, done in one visit to your theme with one report."
+    },
+    {
+      "q": "My store only sells in the US: is the consent fix still useful?",
+      "a": "It can be: the fix honors the GPC signal and adds a Do Not Sell or Share link for US visitors, along with the banner and tag setup. Which state laws apply to you is for your lawyer to decide."
+    }
   ],
   "/es/": [
-    {"q": "¿Cuánto cuesta corregir los píxeles de Meta y Google que se disparan antes del consentimiento de cookies?", "a": "El Esencial cuesta US$600 para 1 sitio, 1 gestor de consentimiento y hasta 2 etiquetas de marketing; la Completa US$1.000 y la de varios dominios o idiomas US$1.500. Es precio fijo, 50 % al empezar y 50 % al entregar, con precios de apertura."},
-    {"q": "¿Puedo revisar gratis si mi web carga trackers antes de que el visitante acepte las cookies?", "a": "Sí. Un marcador se ejecuta en su navegador sobre la página abierta y lee trackers, cookies, Consent Mode, botones del banner, enlace «No vender» y señal GPC; no pulsa nada y no me llega nada. Cubre una página en un momento."},
-    {"q": "¿La corrección de consentimiento funciona con Cookiebot, OneTrust, CookieYes o Complianz?", "a": "Sí. Su gestor de consentimiento queda con «Rechazar todo» en la primera capa, del mismo tamaño y estilo que «Aceptar todo», y hay guías gratuitas paso a paso para cada uno de los cuatro."},
-    {"q": "¿Qué incluye la corrección de Consent Mode v2 y Google Tag Manager?", "a": "Las cuatro señales (ad_storage, analytics_storage, ad_user_data, ad_personalization) denegadas por defecto y actualizadas por el clic del visitante, más activadores para que Google Ads, Meta y TikTok solo se disparen tras la elección correcta. Va en el plan Completa de US$1.000."},
-    {"q": "¿Qué informe recibo después de corregir el consentimiento de cookies y puedo enseñárselo a mi abogado?", "a": "Recibe un informe antes/después en español e inglés con el escáner de PP10, para enseñárselo a su cliente o a su abogado. Documenta lo que vio un navegador y cuándo; no promete cumplimiento y no es asesoría legal."},
-    {"q": "¿Necesito una suscripción mensual para que el consentimiento de cookies siga bien después de la corrección?", "a": "No, el monitoreo es opcional y cuesta US$49-99 al mes: el Básico es un escaneo semanal de 1 sitio y el Plus un escaneo semanal de hasta 3 dominios con alertas."}
+    {
+      "q": "¿Cuánto cuesta corregir los píxeles de Meta y Google que se disparan antes del consentimiento de cookies?",
+      "a": "El Esencial cuesta US$600 para 1 sitio, 1 gestor de consentimiento y hasta 2 etiquetas de marketing; la Completa US$1.000 y la de varios dominios o idiomas US$1.500. Es precio fijo, 50 % al empezar y 50 % al entregar, con precios de apertura."
+    },
+    {
+      "q": "¿Puedo revisar gratis si mi web carga trackers antes de que el visitante acepte las cookies?",
+      "a": "Sí. Un marcador se ejecuta en su navegador sobre la página abierta y lee trackers, cookies, Consent Mode, botones del banner, enlace «No vender» y señal GPC; no pulsa nada y no me llega nada. Cubre una página en un momento."
+    },
+    {
+      "q": "¿La corrección de consentimiento funciona con Cookiebot, OneTrust, CookieYes o Complianz?",
+      "a": "Sí. Su gestor de consentimiento queda con «Rechazar todo» en la primera capa, del mismo tamaño y estilo que «Aceptar todo», y hay guías gratuitas paso a paso para cada uno de los cuatro."
+    },
+    {
+      "q": "¿Qué incluye la corrección de Consent Mode v2 y Google Tag Manager?",
+      "a": "Las cuatro señales (ad_storage, analytics_storage, ad_user_data, ad_personalization) denegadas por defecto y actualizadas por el clic del visitante, más activadores para que Google Ads, Meta y TikTok solo se disparen tras la elección correcta. Va en el plan Completa de US$1.000."
+    },
+    {
+      "q": "¿Qué informe recibo después de corregir el consentimiento de cookies y puedo enseñárselo a mi abogado?",
+      "a": "Recibe un informe antes/después en español e inglés con el escáner de PP10, para enseñárselo a su cliente o a su abogado. Documenta lo que vio un navegador y cuándo; no promete cumplimiento y no es asesoría legal."
+    },
+    {
+      "q": "¿Necesito una suscripción mensual para que el consentimiento de cookies siga bien después de la corrección?",
+      "a": "No, el monitoreo es opcional y cuesta US$49-99 al mes: el Básico es un escaneo semanal de 1 sitio y el Plus un escaneo semanal de hasta 3 dominios con alertas."
+    },
+    {
+      "q": "¿Cuánto tarda la corrección del consentimiento de cookies y Consent Mode en un solo sitio web?",
+      "a": "El cotizador estima 3 días hábiles para Esencial, 5 para Completa y 8 para varios dominios o idiomas. El plazo exacto se acuerda por escrito antes de empezar."
+    },
+    {
+      "q": "¿Por qué usar Google Analytics o Google Ads pasa mi cotización al plan Completa?",
+      "a": "Porque las etiquetas de Google necesitan Consent Mode v2 con las cuatro señales denegadas por defecto, y eso va en Completa por US$1.000. Un solo sitio con hasta 2 etiquetas de marketing que no son de Google cabe en Esencial por US$600."
+    },
+    {
+      "q": "¿Qué pasa si mi empresa tiene más de tres dominios o más de tres idiomas en la web?",
+      "a": "Entonces el cotizador muestra un plan a medida en lugar de un precio. El plan de varios dominios o idiomas cubre hasta 3 dominios o 3 idiomas; lo que pase de ahí se cotiza aparte."
+    },
+    {
+      "q": "¿Hay descuento en la corrección si ya pago su servicio de accesibilidad o de seguridad?",
+      "a": "Sí, los clientes del paquete de accesibilidad (N2) o del servicio mensual de seguridad (N4) tienen un 10 % de descuento en la corrección. El cotizador lo aplica al responder esa pregunta."
+    },
+    {
+      "q": "¿Cómo funciona el anticipo del 50 % de la corrección de consentimiento al pagar?",
+      "a": "Lo marcado como anticipo del 50 % se paga dos veces con Creem: una al empezar y otra al entregar el informe antes/después, con el mismo enlace de pago."
+    },
+    {
+      "q": "¿Recibo una factura en regla con los impuestos resueltos al pagar la corrección?",
+      "a": "Sí. El pago se hace con Creem, que actúa como comerciante registrado y se encarga de impuestos y facturas. Los precios son en dólares estadounidenses."
+    },
+    {
+      "q": "¿Puedo cancelar el monitoreo de consentimiento cuando quiera?",
+      "a": "Sí, el monitoreo es mensual y sin permanencia. Se cancela por correo y el cobro se detiene al mes siguiente."
+    },
+    {
+      "q": "¿Qué revisa exactamente cada semana el monitoreo opcional del consentimiento?",
+      "a": "Un escaneo programado de su sitio verificado que compara resultados en el tiempo y envía una alerta por correo cuando aparece un tracker nuevo antes del consentimiento. El Básico cubre 1 sitio; el Plus, hasta 3 dominios."
+    },
+    {
+      "q": "¿Cómo comprueba que el dominio es mío antes de escanearlo o monitorearlo?",
+      "a": "Usted da una autorización por escrito y publica un token de verificación en el dominio, como etiqueta meta o como un archivo pequeño en /.well-known. Solo se escanea el sitio de un cliente después de ambos pasos."
+    },
+    {
+      "q": "¿Qué pasa con mis accesos a Google Tag Manager y al CMP al entregar la corrección?",
+      "a": "Usted retira los accesos y la retirada queda confirmada por escrito en la entrega. Los informes y accesos no se publican ni se comparten, y se borran al final salvo que contrate el monitoreo."
+    },
+    {
+      "q": "¿Qué no incluye la corrección de consentimiento a precio fijo?",
+      "a": "Asesoría legal o de DPO, la redacción de su política de privacidad, el etiquetado del lado del servidor (se cotiza aparte) y los cambios que usted, sus proveedores o sus plugins hagan después de la entrega."
+    },
+    {
+      "q": "¿Puede corregir el consentimiento en un contenedor de Google Tag Manager del lado del servidor?",
+      "a": "El etiquetado del lado del servidor queda fuera del alcance a precio fijo y se cotiza aparte. El marcador gratuito tampoco ve las etiquetas del servidor, así que necesita una revisión aparte."
+    },
+    {
+      "q": "¿Por qué mi píxel de Meta se sigue disparando después de que el visitante pulsa Rechazar?",
+      "a": "Normalmente porque hay una copia del píxel pegada en el tema o añadida por un plugin o app fuera de Google Tag Manager, o porque la etiqueta de GTM no tiene condición de consentimiento. La corrección pasa todas las etiquetas a GTM y quita las copias."
+    },
+    {
+      "q": "¿Las etiquetas de Meta, TikTok y LinkedIn leen por sí solas el Consent Mode de Google?",
+      "a": "No. El Consent Mode lo leen las etiquetas de Google; las de Meta, TikTok, LinkedIn, Pinterest y similares necesitan su propia condición de consentimiento de marketing en Google Tag Manager o se disparan igual."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el Consent Mode básico y el avanzado?",
+      "a": "En el modo básico las etiquetas de Google no cargan hasta que el visitante consiente. En el avanzado cargan con el estado denegado y envían pings limitados sin cookies. Cuál conviene a su sitio se decide con quien lleve su política de privacidad."
+    },
+    {
+      "q": "¿Qué controla cada señal: ad_storage, analytics_storage, ad_user_data y ad_personalization?",
+      "a": "ad_storage cubre las cookies de publicidad, analytics_storage las de analítica, ad_user_data si se envían datos del usuario a Google para anuncios y ad_personalization si pueden usarse para anuncios personalizados y remarketing."
+    },
+    {
+      "q": "¿Qué es la señal Global Privacy Control y la corrección hace que mi web la respete?",
+      "a": "GPC es un ajuste del navegador que indica a los sitios que el visitante no quiere que se vendan ni compartan sus datos. La corrección configura su sitio para respetarla; si una ley concreta se lo exige es una pregunta para su abogado."
+    },
+    {
+      "q": "¿Quién ve el enlace «No vender ni compartir mis datos» que añade la corrección?",
+      "a": "Se configura para los visitantes de EE. UU. La revisión gratuita solo marca que falta cuando la página carga etiquetas de publicidad."
+    },
+    {
+      "q": "¿Por qué «Rechazar todo» debe estar en la primera capa y verse igual que «Aceptar todo»?",
+      "a": "Las autoridades europeas de protección de datos han dicho que rechazar debe ser tan fácil como aceptar, así que un «Rechazar» escondido o más pequeño es un problema frecuente. La corrección pone ambos botones en la primera capa con el mismo tamaño y estilo; esto no es asesoría legal."
+    },
+    {
+      "q": "¿Por qué la revisión gratuita pide usar una ventana privada del navegador?",
+      "a": "Porque si la página ya guardó una elección de cookies, deja de mostrar lo que carga antes de que el visitante decida. Una ventana privada muestra el estado de primera visita, que es lo que necesita la revisión."
+    },
+    {
+      "q": "¿Cómo pruebo que pulsar «Rechazar» de verdad detiene los trackers en mi sitio?",
+      "a": "Pulse «Rechazar» en su banner, recargue la página, vuelva a pulsar el marcador y elija «Comprobar después de rechazar». La primera captura se guarda en el almacenamiento de sesión de su propio sitio para comparar las dos."
+    },
+    {
+      "q": "¿Qué pasa si la política de seguridad de mi web bloquea el marcador gratuito?",
+      "a": "Si su CSP bloquea scripts externos, el marcador no puede ejecutarse. Escríbame y reviso el sitio con su autorización por escrito."
+    },
+    {
+      "q": "¿Qué es el escáner PP10 y en qué se diferencia del marcador gratuito?",
+      "a": "PP10 es el escáner completo que paso por su sitio con su autorización: cinco escenarios, con y sin GPC, e informes PDF en español e inglés. El marcador solo ve una página en un momento."
+    },
+    {
+      "q": "¿Puedo ver un informe de consentimiento de ejemplo antes de pagar nada?",
+      "a": "Sí, la página enlaza tres PDF de ejemplo hechos por PP10 sobre la tienda demo: el informe de la tienda rota, el de la tienda corregida y un resumen de dos páginas."
+    },
+    {
+      "q": "¿La tienda del ejemplo antes y después es un cliente real?",
+      "a": "No. Moda Guayacán es una tienda demo inventada con identificadores falsos, y en la copia publicada la CSP bloquea Google, Meta y TikTok para que nadie quede rastreado."
+    },
+    {
+      "q": "¿Qué problemas encontró la revisión en la tienda demo rota?",
+      "a": "Seis hallazgos: trackers de marketing antes de elegir, sin «Rechazar» en la primera capa, Consent Mode concedido por defecto, trackers presentes tras rechazar, señales v2 incompletas y sin enlace «No vender ni compartir». La tienda corregida tuvo cero."
+    },
+    {
+      "q": "¿Puedo arreglar mi banner de cookies yo mismo con sus guías gratuitas en vez de contratarle?",
+      "a": "Sí, las guías de Cookiebot, OneTrust, CookieYes y Complianz son de uso libre. Cubren el inventario de etiquetas, los valores por defecto de Consent Mode, las condiciones para etiquetas que no son de Google, el banner y cómo comprobar el resultado."
+    },
+    {
+      "q": "¿Por qué aparecen cookies de Google Analytics antes de que el visitante pulse nada en mi web?",
+      "a": "Normalmente el Consent Mode está concedido por defecto o hay un fragmento gtag en el tema que carga antes que el gestor de consentimiento. La corrección deja las cuatro señales denegadas antes de cualquier etiqueta de Google y solo el clic del visitante las cambia."
+    },
+    {
+      "q": "¿Bajarán mis cifras de Google Ads y de analítica después de corregir el consentimiento?",
+      "a": "Algunas cifras pueden bajar, porque los visitantes que rechazan dejan de rastrearse con cookies; ese es el objetivo de la corrección. Enviar bien las señales v2 es lo que permite a Google usar los datos de quienes sí consienten."
+    },
+    {
+      "q": "¿Redacta o actualiza usted el texto de mi política de cookies y de privacidad?",
+      "a": "No. El texto de la política, la base legal de cada uso de datos y las decisiones de cumplimiento son suyas y de su asesor legal; yo corrijo la configuración técnica."
+    },
+    {
+      "q": "Tengo una agencia: ¿puede corregir el seguimiento con consentimiento en la web de un cliente?",
+      "a": "Sí, con la autorización por escrito del dueño del sitio, y el informe antes/después en español e inglés está pensado para enseñárselo a su cliente. No reviso sitios sin el permiso del dueño."
+    },
+    {
+      "q": "¿Qué pasa si un plugin añade un píxel de seguimiento nuevo después de la entrega?",
+      "a": "Los cambios que usted, sus proveedores o sus plugins hagan después de la entrega quedan fuera de la corrección. El monitoreo opcional envía una alerta por correo cuando aparece un tracker nuevo antes del consentimiento."
+    },
+    {
+      "q": "¿Responde usted si mi web recibe una multa de privacidad después de la corrección?",
+      "a": "No. Los términos en borrador excluyen multas, sanciones y pérdida de rendimiento de campañas, y limitan la responsabilidad total a lo pagado en los 12 meses anteriores. El informe documenta lo que vio un navegador; no promete cumplimiento."
+    },
+    {
+      "q": "¿Dónde está usted y en qué idiomas trabaja?",
+      "a": "Soy Jeremy López, de Jeiperd Solutions, en República Dominicana (UTC-4), y trabajo en español e inglés. Los informes se entregan en los dos idiomas."
+    },
+    {
+      "q": "¿Cómo obtengo un precio exacto para corregir el consentimiento de mi sitio?",
+      "a": "Responda las seis preguntas del cotizador de la página; muestra plan, precio, descuento y plazo, y su botón abre un correo con sus respuestas. También puede reservar una llamada de 15 minutos."
+    },
+    {
+      "q": "¿Qué significa «nuevo escaneo de comprobación» en el plan Esencial?",
+      "a": "Después de la corrección vuelvo a escanear el sitio para que el resultado «después» muestre si aún cargan trackers antes de elegir. Ese escaneo se compara con el de «antes» en el informe."
+    },
+    {
+      "q": "¿Qué archivos recibo cuando termina la corrección de consentimiento?",
+      "a": "El escaneo «después», un archivo de alertas y otro de diferencias con los hallazgos resueltos, los informes PDF en español e inglés y la confirmación por escrito de que se retiraron mis accesos."
+    },
+    {
+      "q": "¿El plan Completa maneja juntas las etiquetas de TikTok, LinkedIn y Google Ads?",
+      "a": "Sí, Completa cubre varias etiquetas de marketing como Google Ads, Meta y TikTok, cada una configurada en Google Tag Manager para dispararse solo tras la elección de consentimiento correcta."
+    },
+    {
+      "q": "¿Qué añade el plan de varios idiomas para una web en español e inglés?",
+      "a": "El banner de consentimiento y sus textos en cada idioma, y un escaneo por dominio, para hasta 3 dominios o 3 idiomas. Cuesta US$1.500."
+    },
+    {
+      "q": "¿Cuántos trackers y gestores de consentimiento reconoce la revisión?",
+      "a": "El motor que viene de PP10 tiene firmas de 20 proveedores de seguimiento y 8 gestores de consentimiento, y el marcador del navegador aplica las mismas reglas a una sola captura."
+    },
+    {
+      "q": "¿La herramienta de revisión de consentimiento es de código abierto?",
+      "a": "Sí, el repositorio está publicado en GitHub con licencia MIT, y las fuentes tienen licencia SIL OFL 1.1."
+    },
+    {
+      "q": "¿Esta página de corrección de consentimiento usa cookies o píxeles de seguimiento?",
+      "a": "No. La página no usa cookies, analítica ni píxeles de publicidad, y sus fuentes se sirven desde el mismo sitio; puede comprobarlo con el marcador."
+    },
+    {
+      "q": "¿Qué es el combo de accesibilidad más consentimiento?",
+      "a": "El paquete de tienda WCAG 2.2 AA (N2) más esta corrección de consentimiento, hechos en una sola visita a su tema y con un solo informe."
+    },
+    {
+      "q": "Mi tienda solo vende en EE. UU.: ¿me sirve igual la corrección de consentimiento?",
+      "a": "Puede servirle: la corrección respeta la señal GPC y añade un enlace «No vender ni compartir» para visitantes de EE. UU., además del banner y las etiquetas. Qué leyes estatales le aplican lo decide su abogado."
+    }
   ]
 }
